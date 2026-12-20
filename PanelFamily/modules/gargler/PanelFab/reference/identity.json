@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "text": "MODUL.ARCORE",
+      "box_mm": [
+        32.01218,
+        119.52109999999999,
+        49.027629999999995,
+        122.43
+      ],
+      "characters": "MODUL.ARCORE",
+      "counters": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "text": "TOIL / NLC",
+      "box_mm": [
+        35.460105,
+        124.2019,
+        45.579705,
+        126.68
+      ],
+      "characters": "TOIL/NLC",
+      "counters": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finish": "white ink; three-dot and trace motif in solid ENIG",
+  "provenance": "Blanks de dingue JLCPCB signature; upstream credits from original module documentation"
+}

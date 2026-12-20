@@ -1,5 +1,5 @@
-Drill report for chordseq-thonk-panel-revA.kicad_pcb
-Created on 2026-12-20T22:20:07
+Drill report for chordseq-thonk-panel-revJ1.kicad_pcb
+Created on 2026-12-20T23:43:06
 
 Copper Layer Stackup:
     =============================================================
@@ -7,7 +7,7 @@ Copper Layer Stackup:
     L2 :  B.Cu                      back
 
 
-Drill file 'chordseq-thonk-panel-revA.drl' contains
+Drill file 'chordseq-thonk-panel-revJ1.drl' contains
     plated through holes:
     =============================================================
 

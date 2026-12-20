@@ -237,5 +237,19 @@
       "diameter": 8.0,
       "kind": "Pot"
     }
-  ]
+  ],
+  "slug": "gargler",
+  "title": "GARGLER",
+  "hp": 16,
+  "tagline": "ORDER IS A PHASE",
+  "repository": "GARGLER",
+  "source_x_min_mm": -3.01998,
+  "notes": [
+    "Original 16 HP outline and all 39 hole centres and diameters retained.",
+    "The final lower LED follows the source drill at X=42.4 mm, correcting the table entry at 42.2 mm."
+  ],
+  "release_name": "gargler-panel-revJ1",
+  "revision": "J1",
+  "finish": "JLCPCB gold hatch",
+  "credits": "TOIL / NLC"
 }

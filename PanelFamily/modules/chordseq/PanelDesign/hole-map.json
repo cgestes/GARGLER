@@ -561,12 +561,15 @@
   "format_label": "165 MM / THONK",
   "tagline": "MOTION IN HARMONY",
   "variant": "Thonk",
-  "release_name": "chordseq-thonk-panel-revA",
+  "release_name": "chordseq-thonk-panel-revJ1",
   "notes": [
     "Thonk control-board version. The original build uses different STOP/RND buttons and a different RND position.",
     "Original 165 x 128.5 mm outline and custom 159 mm horizontal mounting pitch retained. Allow 33 HP of rack space and use sliding nuts or check the rail; this is not a standard 33 HP panel width.",
     "RESET/FLIP inputs at x=33.9 / 55.5 mm use 6.101 mm jack holes; the buttons at x=44.7 / 66.3 mm use 5.101 mm holes. These four diameters correct the supplied panel to match the Thonk PCB and build photo.",
     "RND is centred at x=82.5, y=37.6 mm from the lower left, 0.1 mm above the table, matching the Thonk switch footprint.",
     "All 65 component centres and types are checked against the Thonk PCB; the largest remaining source rounding difference is 0.01 mm on RANGE 3. All 69 openings remain non-plated."
-  ]
+  ],
+  "revision": "J1",
+  "finish": "JLCPCB gold hatch",
+  "credits": "TOIL / TIMMJN / THONK"
 }

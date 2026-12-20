@@ -1,6 +1,6 @@
 {
-  "revision": "A",
-  "target": "OSH Park After Dark 2-layer / nominal 1.6 mm / 1 oz / clear mask / black FR4 / ENIG / white ink",
+  "revision": "J1",
+  "target": "JLCPCB 2-layer FR4 / 1.6 mm / 1 oz / black solder mask / ENIG gold hatch / white ink",
   "kicad_version": "10.0.5",
   "drc_violations": 0,
   "geometry": {
@@ -88,7 +88,11 @@
     "notes": [
       "Source panel is 25 mm wide (5 HP envelope). The original four mounting holes at x=3 and 22 mm are retained. Their 19 mm pitch is custom: use sliding nuts or verify the actual rail.",
       "All 10 source holes and the source outline are retained."
-    ]
+    ],
+    "release_name": "wavefolder-panel-revJ1",
+    "revision": "J1",
+    "finish": "JLCPCB gold hatch",
+    "credits": "TOIL / YUSYNTH"
   },
   "production_adjustments": {},
   "source_verification": {
@@ -97,27 +101,75 @@
     "intentional_corrections": []
   },
   "validation": {
+    "identity": {
+      "F": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "F.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL",
+          "layer": "F.SilkS",
+          "characters": 4,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "YUSYNTH",
+          "layer": "F.SilkS",
+          "characters": 7,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ],
+      "B": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "B.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL",
+          "layer": "B.SilkS",
+          "characters": 4,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "YUSYNTH",
+          "layer": "B.SilkS",
+          "characters": 7,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ]
+    },
     "holes_verified": 10,
     "max_drill_error_mm": 0.0,
     "outline_verified": true,
     "artwork": {
       "F": {
         "Cu": {
-          "area_mm2": 304.1834,
-          "xor_vs_prepared_mm2": 0.001048,
+          "area_mm2": 583.4579,
+          "xor_vs_prepared_mm2": 0.001226,
           "minimum_feature_um": 153,
           "feature_errors": 0
         },
         "Mask": {
-          "area_mm2": 117.8562,
-          "xor_vs_prepared_mm2": 0.000231,
-          "minimum_feature_um": 102,
+          "area_mm2": 292.4093,
+          "xor_vs_prepared_mm2": 0.000642,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 122.3761,
-          "xor_vs_prepared_mm2": 0.002224,
-          "minimum_feature_um": 127,
+          "area_mm2": 127.6881,
+          "xor_vs_prepared_mm2": 0.002116,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       },
@@ -131,23 +183,24 @@
         "Mask": {
           "area_mm2": 0.0,
           "xor_vs_prepared_mm2": 0.0,
-          "minimum_feature_um": 102,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 27.9022,
-          "xor_vs_prepared_mm2": 0.00012,
-          "minimum_feature_um": 127,
+          "area_mm2": 27.4146,
+          "xor_vs_prepared_mm2": 0.000124,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       }
     }
   },
   "sha256": {
+    "identity_artwork": "d33b2f79940fc8eaa6d2c6e32e8dd8707b79572b7a515c89c6918bce84598086",
     "source_artwork": "62341d84c52cb6f22015d11b8e1430f2a7e7ae3a9d57e31cee45b13560eb7f04",
-    "mechanical_definition": "2ed4512775bd3a0c862a24ac1d818eded9c03bd75d88fcfa92ad401f910b7911",
-    "board": "a38415f8efd23da7e4b46c6efd782cf046df0507d1fd7a319edab305da92220f",
-    "gerber_zip": "ffb5ee5680ee5475e5c1666c6333d3e6288c8321b932d300ffbc60a5b3f33b45",
-    "print_proof": "e86e9a06bc1190abc116b8842f41b5cb1604938ac3db557f838dcf5baecbdbb1"
+    "mechanical_definition": "8afb66b9f1b2d9ef116ee8e39d3aeb6f5f76598152db4d46ff1bcd930c2dee92",
+    "board": "40153e9eda71ca2778066736ce63eb4e5ffd688b42c69c8df5751e01ac240511",
+    "gerber_zip": "b8bfa081af90d494dc0d0c4e5d195c600628464488f0b86fff462d2e6010863d",
+    "print_proof": "2bee837c268eaeed1697e0fd11df3746601d65f0bf7ac5179ed829eae183ff49"
   }
 }

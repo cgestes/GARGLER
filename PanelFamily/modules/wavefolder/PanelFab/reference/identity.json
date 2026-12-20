@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "text": "MODUL.ARCORE",
+      "box_mm": [
+        5.220000000000001,
+        119.4224,
+        19.78,
+        122.08000000000001
+      ],
+      "characters": "MODUL.ARCORE",
+      "counters": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "text": "TOIL",
+      "box_mm": [
+        10.5089,
+        122.2814,
+        14.4911,
+        124.58000000000001
+      ],
+      "characters": "TOIL",
+      "counters": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "YUSYNTH",
+      "box_mm": [
+        8.3599,
+        125.01729999999999,
+        16.6401,
+        127.28
+      ],
+      "characters": "YUSYNTH",
+      "counters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "finish": "white ink; three-dot and trace motif in solid ENIG",
+  "provenance": "Blanks de dingue JLCPCB signature; upstream credits from original module documentation"
+}

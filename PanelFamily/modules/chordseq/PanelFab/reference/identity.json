@@ -1,0 +1,86 @@
+{
+  "items": [
+    {
+      "text": "MODUL.ARCORE",
+      "box_mm": [
+        21.992275,
+        123.27109999999999,
+        39.007725,
+        126.18
+      ],
+      "characters": "MODUL.ARCORE",
+      "counters": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "text": "TOIL / TIMMJN / THONK",
+      "box_mm": [
+        123.52799999999999,
+        123.5301,
+        146.472,
+        126.08000000000001
+      ],
+      "characters": "TOIL/TIMMJN/THONK",
+      "counters": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "text": "MOTION IN HARMONY",
+      "box_mm": [
+        73.33597499999999,
+        123.8173,
+        91.66402500000001,
+        126.08000000000001
+      ],
+      "characters": "MOTIONINHARMONY",
+      "counters": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "finish": "white ink; three-dot and trace motif in solid ENIG",
+  "provenance": "Blanks de dingue JLCPCB signature; upstream credits from original module documentation"
+}

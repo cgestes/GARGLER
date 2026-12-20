@@ -160,5 +160,9 @@
   "notes": [
     "Gate jack is on the left; LED is on the right, following the original panel and control PCB. The layout table swaps them.",
     "All 21 source holes and the source outline are retained."
-  ]
+  ],
+  "release_name": "clonk-panel-revJ1",
+  "revision": "J1",
+  "finish": "JLCPCB gold hatch",
+  "credits": "TOIL / MFOS"
 }

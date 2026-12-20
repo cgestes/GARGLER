@@ -1,6 +1,6 @@
 {
-  "revision": "A",
-  "target": "OSH Park After Dark 2-layer / nominal 1.6 mm / 1 oz / clear mask / black FR4 / ENIG / white ink",
+  "revision": "J1",
+  "target": "JLCPCB 2-layer FR4 / 1.6 mm / 1 oz / black solder mask / ENIG gold hatch / white ink",
   "kicad_version": "10.0.5",
   "drc_violations": 0,
   "geometry": {
@@ -566,14 +566,17 @@
     "format_label": "165 MM / THONK",
     "tagline": "MOTION IN HARMONY",
     "variant": "Thonk",
-    "release_name": "chordseq-thonk-panel-revA",
+    "release_name": "chordseq-thonk-panel-revJ1",
     "notes": [
       "Thonk control-board version. The original build uses different STOP/RND buttons and a different RND position.",
       "Original 165 x 128.5 mm outline and custom 159 mm horizontal mounting pitch retained. Allow 33 HP of rack space and use sliding nuts or check the rail; this is not a standard 33 HP panel width.",
       "RESET/FLIP inputs at x=33.9 / 55.5 mm use 6.101 mm jack holes; the buttons at x=44.7 / 66.3 mm use 5.101 mm holes. These four diameters correct the supplied panel to match the Thonk PCB and build photo.",
       "RND is centred at x=82.5, y=37.6 mm from the lower left, 0.1 mm above the table, matching the Thonk switch footprint.",
       "All 65 component centres and types are checked against the Thonk PCB; the largest remaining source rounding difference is 0.01 mm on RANGE 3. All 69 openings remain non-plated."
-    ]
+    ],
+    "revision": "J1",
+    "finish": "JLCPCB gold hatch",
+    "credits": "TOIL / TIMMJN / THONK"
   },
   "production_adjustments": {},
   "source_verification": {
@@ -626,27 +629,75 @@
     "mounting": "Original 165 mm width and custom 159 mm horizontal mounting pitch retained."
   },
   "validation": {
+    "identity": {
+      "F": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "F.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / TIMMJN / THONK",
+          "layer": "F.SilkS",
+          "characters": 17,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "MOTION IN HARMONY",
+          "layer": "F.SilkS",
+          "characters": 15,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ],
+      "B": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "B.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / TIMMJN / THONK",
+          "layer": "B.SilkS",
+          "characters": 17,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "MOTION IN HARMONY",
+          "layer": "B.SilkS",
+          "characters": 15,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ]
+    },
     "holes_verified": 69,
     "max_drill_error_mm": 0.0,
     "outline_verified": true,
     "artwork": {
       "F": {
         "Cu": {
-          "area_mm2": 1793.4797,
-          "xor_vs_prepared_mm2": 0.008395,
+          "area_mm2": 3368.2726,
+          "xor_vs_prepared_mm2": 0.007157,
           "minimum_feature_um": 153,
           "feature_errors": 0
         },
         "Mask": {
-          "area_mm2": 994.3772,
-          "xor_vs_prepared_mm2": 0.00401,
-          "minimum_feature_um": 102,
+          "area_mm2": 1769.5936,
+          "xor_vs_prepared_mm2": 0.007663,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 382.4357,
-          "xor_vs_prepared_mm2": 0.000813,
-          "minimum_feature_um": 127,
+          "area_mm2": 419.9859,
+          "xor_vs_prepared_mm2": 0.001122,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       },
@@ -660,23 +711,24 @@
         "Mask": {
           "area_mm2": 0.0,
           "xor_vs_prepared_mm2": 0.0,
-          "minimum_feature_um": 102,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 65.4803,
-          "xor_vs_prepared_mm2": 0.000822,
-          "minimum_feature_um": 127,
+          "area_mm2": 60.7532,
+          "xor_vs_prepared_mm2": 0.000356,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       }
     }
   },
   "sha256": {
+    "identity_artwork": "a1f8d93645807a54940e83e6f3a434148a82c1bff685b9fc180a012ce380a86c",
     "source_artwork": "9c4e08e4115da455dabe1bcafa18fff50f0c0ef14469c070354aeefbc06997ca",
-    "mechanical_definition": "9f912e381c78f570f7a66ad66e4a09dc6fe23fed7bdebf2f171c153e0a9a2158",
-    "board": "d7625bc98a70b3450fa64c5a56156e24a2bf86b523e6af893fa6c53d93f98ced",
-    "gerber_zip": "b7a885ad4f233c7296787352ed69435c639090761a701c59b44b93bd15736430",
-    "print_proof": "67ce07c61dfba6226e28d9f649efda486c56d1df008c0ca989576577b08b4ba3"
+    "mechanical_definition": "3c74314b98223e59ee24e2871daf85d3add2075e78c4cda702ff2d97fd0020e3",
+    "board": "f86406739c0734d900f5d027aa73861275cfc0d4ee513fb6225737286682cff9",
+    "gerber_zip": "e29e68c87d91173e752b3b574109c2394746898a70bb2092c8a3b7a2ee900271",
+    "print_proof": "3067198bc80dbbfe00071742a7b958192bc51316c7c2e24fdf0d21c6f5097b4a"
   }
 }

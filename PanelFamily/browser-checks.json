@@ -1,70 +1,51 @@
 {
-  "browser": "Orca WKWebView",
-  "panels": 5,
-  "component_counts": [
-    21,
-    10,
-    19,
-    14,
-    69
-  ],
-  "fitted_toggle": true,
-  "artwork_toggle": true,
-  "hole_overlay_toggle": true,
   "desktop": {
-    "width": 1500,
-    "panel_height_px": 680,
-    "page_overflow": false
+    "cards": 6,
+    "documentWidth": 1500,
+    "holes": [
+      39,
+      21,
+      10,
+      19,
+      14,
+      69
+    ],
+    "links": [
+      "modules/gargler/PanelFab/release/gargler-panel-revJ1-gerbers.zip",
+      "modules/gargler/PanelFab/release/output/pdf/gargler-panel-revJ1-1to1.pdf",
+      "modules/clonk/PanelFab/release/clonk-panel-revJ1-gerbers.zip",
+      "modules/clonk/PanelFab/release/output/pdf/clonk-panel-revJ1-1to1.pdf",
+      "modules/wavefolder/PanelFab/release/wavefolder-panel-revJ1-gerbers.zip",
+      "modules/wavefolder/PanelFab/release/output/pdf/wavefolder-panel-revJ1-1to1.pdf",
+      "modules/wavefreaker/PanelFab/release/wavefreaker-panel-revJ1-gerbers.zip",
+      "modules/wavefreaker/PanelFab/release/output/pdf/wavefreaker-panel-revJ1-1to1.pdf",
+      "modules/rat/PanelFab/release/rat-panel-revJ1-gerbers.zip",
+      "modules/rat/PanelFab/release/output/pdf/rat-panel-revJ1-1to1.pdf",
+      "modules/chordseq/PanelFab/release/chordseq-thonk-panel-revJ1-gerbers.zip",
+      "modules/chordseq/PanelFab/release/output/pdf/chordseq-thonk-panel-revJ1-1to1.pdf"
+    ],
+    "width": 1500
   },
-  "narrow_screen": {
-    "width": 430,
-    "page_overflow": false,
-    "gallery_scrolls_to_last_panel": true
+  "artwork": {
+    "hidden": true,
+    "pressed": "true"
   },
-  "pdfs_visually_reviewed": [
-    "clonk",
-    "wavefolder",
-    "wavefreaker",
-    "rat",
-    "chordseq (2 pages)"
-  ],
-  "preview": "modularcore-family.png",
-  "family_layout": {
-    "viewport_width": 1145,
-    "page_width": 1145,
-    "rows": 2,
-    "all_cards_within_viewport": true
+  "hole overlay": {
+    "pressed": "true",
+    "visible": true
   },
-  "preview_method": "Five final SVGs rendered into an overview with the real browser canvas.",
-  "chordseq": {
-    "browser": "Orca WKWebView",
-    "module": "ChordSeq Thonk",
-    "component_counts": {
-      "Pot": 24,
-      "Jack": 15,
-      "Toggle": 13,
-      "Button": 3,
-      "LED": 10,
-      "Mount": 4
-    },
-    "fitted_toggle": true,
-    "artwork_toggle": true,
-    "hole_overlay_toggle": true,
-    "desktop": {
-      "width": 1500,
-      "panel_height_px": 680,
-      "page_overflow": false
-    },
-    "narrow_screen": {
-      "width": 430,
-      "page_width": 430,
-      "gallery_width": 394,
-      "gallery_scroll_width": 713,
-      "scrollable_to_right_edge": true
-    },
-    "visual_review": "Final fitted SVG rasterized by the browser into chordseq-fitted.png and inspected; both A4 PDF pages rendered and inspected.",
-    "window_screenshot": "The screenshot API timed out; the PNG uses the browser SVG renderer instead.",
-    "preview": "chordseq-fitted.png",
-    "physical_fit_verified": false
-  }
+  "mobile": {
+    "documentWidth": 430,
+    "galleryScrollWidth": 1997,
+    "galleryWidth": 394,
+    "panels": 6,
+    "width": 430
+  },
+  "console": {
+    "entries": [],
+    "truncated": false
+  },
+  "revision": "J1",
+  "renderer": "Orca native browser SVG/canvas",
+  "render_note": "PNG overview and individual panels are actual browser SVG renders; hardware and material appearance are illustrative."
 }

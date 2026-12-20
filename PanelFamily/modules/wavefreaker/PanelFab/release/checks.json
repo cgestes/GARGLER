@@ -1,6 +1,6 @@
 {
-  "revision": "A",
-  "target": "OSH Park After Dark 2-layer / nominal 1.6 mm / 1 oz / clear mask / black FR4 / ENIG / white ink",
+  "revision": "J1",
+  "target": "JLCPCB 2-layer FR4 / 1.6 mm / 1 oz / black solder mask / ENIG gold hatch / white ink",
   "kicad_version": "10.0.5",
   "drc_violations": 0,
   "geometry": {
@@ -152,7 +152,11 @@
       "New 60.72 x 128.5 mm / 12 HP frame. Source 52 mm component layout is centred with a +4.36 mm X translation.",
       "All 15 relative component centres are retained. Four new 3.2 mm mounts at x=7.50 / 53.22 and y=3 / 125.5 mm.",
       "New shaft openings: pots 8 mm, jacks 6.101 mm, toggle 6.501 mm, LED 3.101 mm. Confirm shaft diameters and body fit on the actual build."
-    ]
+    ],
+    "release_name": "wavefreaker-panel-revJ1",
+    "revision": "J1",
+    "finish": "JLCPCB gold hatch",
+    "credits": "TOIL / MFOS"
   },
   "production_adjustments": {},
   "source_verification": {
@@ -162,27 +166,61 @@
     "mechanical_fit": "Print template and fit to the actual assembly before ordering."
   },
   "validation": {
+    "identity": {
+      "F": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "F.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / MFOS",
+          "layer": "F.SilkS",
+          "characters": 9,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ],
+      "B": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "B.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / MFOS",
+          "layer": "B.SilkS",
+          "characters": 9,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ]
+    },
     "holes_verified": 19,
     "max_drill_error_mm": 0.0,
     "outline_verified": true,
     "artwork": {
       "F": {
         "Cu": {
-          "area_mm2": 545.7909,
-          "xor_vs_prepared_mm2": 0.001551,
+          "area_mm2": 1057.2661,
+          "xor_vs_prepared_mm2": 0.001281,
           "minimum_feature_um": 153,
           "feature_errors": 0
         },
         "Mask": {
-          "area_mm2": 228.2382,
-          "xor_vs_prepared_mm2": 0.000583,
-          "minimum_feature_um": 102,
+          "area_mm2": 539.1016,
+          "xor_vs_prepared_mm2": 0.000613,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 188.8059,
-          "xor_vs_prepared_mm2": 0.00409,
-          "minimum_feature_um": 127,
+          "area_mm2": 198.7835,
+          "xor_vs_prepared_mm2": 0.001781,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       },
@@ -196,23 +234,24 @@
         "Mask": {
           "area_mm2": 0.0,
           "xor_vs_prepared_mm2": 0.0,
-          "minimum_feature_um": 102,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 28.4496,
-          "xor_vs_prepared_mm2": 0.000133,
-          "minimum_feature_um": 127,
+          "area_mm2": 33.6146,
+          "xor_vs_prepared_mm2": 0.000591,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       }
     }
   },
   "sha256": {
+    "identity_artwork": "5d570af4166afff09ceb1b09e0ef512a9d2cc9bbf86e438352e23f96abc4b459",
     "source_artwork": "56038ee9e506d5e8e016e1bf68aec7118a5e7b7dd8cff7ae60ae5af8e42d472f",
-    "mechanical_definition": "bb2cd2b8c6808d4a009ccb6dd9257f9f6a75b0f97cb1ac4627ead8e4dd95cd0b",
-    "board": "9d9f74bfea6fdeb0b70ce54ed0d40bf36fe34bdcabd472fe985e363d36ce3f39",
-    "gerber_zip": "55b3cbab73b2a9801c031313834a71692823939aaeee78cfa73472c0695d0e27",
-    "print_proof": "b62c8fc1280e689f232f4d62c16a4dc2c7ed5fc87132fb9603ed83de187aaf4a"
+    "mechanical_definition": "9124d8885c63fdfab4c31d8890f698116d3cf782dcb0101fa8f23f18c176202b",
+    "board": "2c893fc384dc887a65d5a2f1e7c703c134d58890eee9aa25e69a38f3e6a07857",
+    "gerber_zip": "d3a66dd69ed34b94f273f5a5c8135f9e242c28352c784d87410f846e6d6403ca",
+    "print_proof": "681920d263e8f6ee7a45710a7182052067c5067626674f80004c05813a3d3d68"
   }
 }

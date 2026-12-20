@@ -18,12 +18,12 @@
       format:card.querySelector('header span').textContent,
       info:card.querySelector('footer strong').textContent};
   }));
-  const c=document.createElement('canvas');c.width=1700;c.height=800;
+  const c=document.createElement('canvas');c.width=2050;c.height=800;
   const ctx=c.getContext('2d');ctx.fillStyle='#191c1c';ctx.fillRect(0,0,c.width,c.height);
-  ctx.fillStyle='#f0ede3';ctx.font='bold 22px Helvetica';ctx.fillText('MODUL.ARCORE / THE EXTENDED FAMILY',42,43);
-  ctx.fillStyle='#b7663e';ctx.font='12px Helvetica';ctx.fillText('BLANKS DE DINGUE / TOIL SERIES / REV A',42,71);
-  ctx.textAlign='right';ctx.fillStyle='#b1b2a7';ctx.fillText('COPPER / ENIG GOLD / WHITE INK',1658,71);
-  ctx.strokeStyle='#494b43';ctx.beginPath();ctx.moveTo(42,91);ctx.lineTo(1658,91);ctx.stroke();
+  ctx.fillStyle='#f0ede3';ctx.font='bold 22px Helvetica';ctx.fillText('MODUL.ARCORE / THE PANEL FAMILY',42,43);
+  ctx.fillStyle='#d2ad64';ctx.font='12px Helvetica';ctx.fillText('BLANKS DE DINGUE / TOIL SERIES / REV J1',42,71);
+  ctx.textAlign='right';ctx.fillStyle='#b1b2a7';ctx.fillText('JLCPCB / GOLD HATCH / WHITE INK',c.width-42,71);
+  ctx.strokeStyle='#494b43';ctx.beginPath();ctx.moveTo(42,91);ctx.lineTo(c.width-42,91);ctx.stroke();
   let x=(c.width-panels.reduce((s,p)=>s+p.width,0)-gap*(panels.length-1))/2;
   for(const p of panels){
     const cx=x+p.width/2;ctx.textAlign='center';ctx.fillStyle='#f0ede3';ctx.font='bold 15px Helvetica';ctx.fillText(p.name,cx,122);

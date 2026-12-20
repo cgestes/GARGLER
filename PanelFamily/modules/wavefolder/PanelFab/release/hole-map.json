@@ -83,5 +83,9 @@
   "notes": [
     "Source panel is 25 mm wide (5 HP envelope). The original four mounting holes at x=3 and 22 mm are retained. Their 19 mm pitch is custom: use sliding nuts or verify the actual rail.",
     "All 10 source holes and the source outline are retained."
-  ]
+  ],
+  "release_name": "wavefolder-panel-revJ1",
+  "revision": "J1",
+  "finish": "JLCPCB gold hatch",
+  "credits": "TOIL / YUSYNTH"
 }

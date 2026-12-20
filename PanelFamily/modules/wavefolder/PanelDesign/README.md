@@ -8,3 +8,5 @@ Open [wavefolder-modularcore.html](wavefolder-modularcore.html) for the standalo
 - `hole-map.json`: coordinates in millimetres, upper-left origin.
 
 Fabrication files, source verification and mechanical decisions are documented in [PanelFab](../PanelFab/README.md). Colours and hardware appearance are illustrative. No physical panel has been fabricated yet.
+
+`wavefolder-fitted.png` is a browser-rendered PNG of the final SVG with illustrative hardware. Browser checks are recorded in `browser-checks.json`.

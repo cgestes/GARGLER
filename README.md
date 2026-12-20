@@ -1,29 +1,28 @@
 # GARGLER - a chaotic CV generator Eurorack module
 
-## MODUL.ARCORE panel / Rev A
+## MODUL.ARCORE panel / Rev J1 / JLCPCB
 
-This fork adds a black, copper, gold and white **Gargler** panel, with editable
-KiCad sources, fabrication Gerbers and a full-size fit template. The original
-module design and documentation are by [TOILmodular](https://github.com/TOILmodular/GARGLER).
+This fork adds a **JLCPCB Gold hatch** panel: black solder mask, exposed ENIG
+gold and white silkscreen. The MODUL.ARCORE signature follows Blanks de dingue;
+**TOIL / NLC** remains visible in white on both faces. Original module
+design and documentation: [TOILmodular](https://github.com/TOILmodular/GARGLER).
 
-<img height="420" src="PanelDesign/gargler-fitted.svg" alt="Gargler MODUL.ARCORE panel with illustrative hardware">
+<img height="420" src="PanelDesign/gargler-fitted.png" alt="GARGLER JLCPCB Gold hatch panel with illustrative hardware">
 
-- **Fabrication instructions:** [PanelFab](PanelFab/README.md)
-- **Fabricator upload:** [Gerber ZIP](PanelFab/release/gargler-panel-revA-gerbers.zip)
-- **Complete editable package:** [Project ZIP](PanelFab/gargler-panel-revA-project.zip)
-- **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/gargler-panel-revA-1to1.pdf)
-- **Final exported layers:** [Gerber proof](PanelFab/release/gargler-gerber-proof.png)
-- **Interactive preview:** [Download this self-contained HTML and open it in a browser](PanelDesign/gargler-modularcore.html)
+- **Fabrication and ordering instructions:** [PanelFab](PanelFab/README.md)
+- **Upload this panel to JLCPCB:** [Gerber ZIP](PanelFab/release/gargler-panel-revJ1-gerbers.zip)
+- **Complete editable package:** [Project ZIP](PanelFab/gargler-panel-revJ1-project.zip)
+- **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/gargler-panel-revJ1-1to1.pdf)
+- **Front and rear exported layers:** [Gerber proof](PanelFab/release/gargler-gerber-proof.png)
+- **Interactive preview:** [Download this HTML and open it in a browser](PanelDesign/gargler-modularcore.html)
 
-The fabrication release passed KiCad DRC and independent Gerber/Excellon
-readback checks. Physical fit has not been tested; check the 1:1 template
-against the actual hardware and rails before ordering.
+Rev J1 replaces the earlier clear-mask release. All hole centres, diameters and
+the outline are unchanged. KiCad DRC, Gerber/Excellon readback and plotted
+logo/credit checks pass. Check the actual hardware against the 1:1 template
+and review JLCPCB's production files before manufacture.
 
-The image and interactive preview preserve the original design study; use the
-final exported-layer proof and `PanelFab` files for manufacturing.
-
-The [extended panel family](PanelFamily/README.md) includes CLONK, WaveFolder,
-WaveFreaker, RAT and ChordSeq, with a combined preview and project bundle.
+See the [complete six-panel family](PanelFamily/README.md) for all previews,
+individual Gerbers and the combined editable project bundle.
 
 ## Original module documentation
 

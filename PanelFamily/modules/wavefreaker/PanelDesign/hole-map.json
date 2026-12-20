@@ -147,5 +147,9 @@
     "New 60.72 x 128.5 mm / 12 HP frame. Source 52 mm component layout is centred with a +4.36 mm X translation.",
     "All 15 relative component centres are retained. Four new 3.2 mm mounts at x=7.50 / 53.22 and y=3 / 125.5 mm.",
     "New shaft openings: pots 8 mm, jacks 6.101 mm, toggle 6.501 mm, LED 3.101 mm. Confirm shaft diameters and body fit on the actual build."
-  ]
+  ],
+  "release_name": "wavefreaker-panel-revJ1",
+  "revision": "J1",
+  "finish": "JLCPCB gold hatch",
+  "credits": "TOIL / MFOS"
 }

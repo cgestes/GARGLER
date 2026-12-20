@@ -1,5 +1,5 @@
-Drill report for clonk-panel-revA.kicad_pcb
-Created on 2026-12-20T19:03:23
+Drill report for clonk-panel-revJ1.kicad_pcb
+Created on 2026-12-20T23:39:51
 
 Copper Layer Stackup:
     =============================================================
@@ -7,7 +7,7 @@ Copper Layer Stackup:
     L2 :  B.Cu                      back
 
 
-Drill file 'clonk-panel-revA.drl' contains
+Drill file 'clonk-panel-revJ1.drl' contains
     plated through holes:
     =============================================================
 

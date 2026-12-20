@@ -1,5 +1,5 @@
-Drill report for gargler-panel-revA.kicad_pcb
-Created on 2026-12-20T18:44:49
+Drill report for gargler-panel-revJ1.kicad_pcb
+Created on 2026-12-20T23:42:17
 
 Copper Layer Stackup:
     =============================================================
@@ -7,7 +7,7 @@ Copper Layer Stackup:
     L2 :  B.Cu                      back
 
 
-Drill file 'gargler-panel-revA.drl' contains
+Drill file 'gargler-panel-revJ1.drl' contains
     plated through holes:
     =============================================================
 

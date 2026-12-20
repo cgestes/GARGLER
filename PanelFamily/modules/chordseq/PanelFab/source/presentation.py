@@ -53,23 +53,23 @@ def publish_design(faces,m,folder):
     surface=cairo.ImageSurface(cairo.FORMAT_RGB24,round(m['width_mm']*scale),round(m['height_mm']*scale))
     ctx=cairo.Context(surface);ctx.scale(scale,scale);render(ctx,faces[0],m)
     surface.write_to_png(str(folder/(slug+'-artwork.png')))
-    name=m.get('release_name',slug+'-panel-revA')
+    name=m.get('release_name',slug+'-panel-revJ1')
     links=f'<a href="../PanelFab/release/{name}-gerbers.zip" download>Gerbers ↗</a><a href="../PanelFab/release/output/pdf/{name}-1to1.pdf">1:1 fit proof ↗</a>'
     notes='<h3>Mechanical notes</h3><ul>'+''.join('<li>'+escape(s)+'</li>' for s in m['notes'])+'</ul>'
-    html=page(m['title'],card(m,fitted,links),notes,'Black FR4. Copper under clear mask. Exposed ENIG gold. White legends.')
+    html=page(m['title'],card(m,fitted,links),notes,'JLCPCB gold hatch. Black solder mask, ENIG gold and white legends. Visible upstream credits.')
     (folder/(slug+'-modularcore.html')).write_text(html)
     (folder/'hole-map.json').write_text(json.dumps(m,indent=2)+'\n')
 
 
 def family_page(family):
     cards='';notes='<h3>Mechanical decisions</h3><ul>'
-    for slug in ['clonk','wavefolder','wavefreaker','rat','chordseq']:
+    for slug in ['gargler','clonk','wavefolder','wavefreaker','rat','chordseq']:
         root=family/'modules'/slug
         m=json.loads((root/'PanelFab/reference/mechanics.json').read_text())
         graphic=(root/'PanelDesign'/f'{slug}-fitted.svg').read_text()
-        name=m.get('release_name',slug+'-panel-revA')
+        name=m.get('release_name',slug+'-panel-revJ1')
         links=f'<a href="modules/{slug}/PanelFab/release/{name}-gerbers.zip" download>Gerbers ↗</a><a href="modules/{slug}/PanelFab/release/output/pdf/{name}-1to1.pdf">1:1 fit proof ↗</a>'
         cards+=card(m,graphic,links)
         notes+=f'<li><strong>{escape(m["title"])}</strong> — {escape(m["notes"][0])}</li>'
     notes+='</ul>'
-    (family/'modularcore-family.html').write_text(page('THE EXTENDED FAMILY',cards,notes,'Five panels in the Gargler / Blanks de dingue visual language. Fabrication artwork with illustrative hardware.'))
+    (family/'modularcore-family.html').write_text(page('THE PANEL FAMILY',cards,notes,'Six panels in the Gargler / Blanks de dingue visual language. Fabrication artwork with illustrative hardware.'))

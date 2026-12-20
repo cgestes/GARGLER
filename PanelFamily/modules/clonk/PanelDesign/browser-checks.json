@@ -1,0 +1,8 @@
+{
+  "revision": "J1",
+  "module": "clonk",
+  "renderer": "Orca native browser SVG/canvas",
+  "verification": "Shared family preview controls and mobile layout verified; same rendered SVG embedded in the individual page.",
+  "svg_sha256": "3a30b0e3b3e42acf5420e048d05a91e330a0b727a409da8300f290cda534da5f",
+  "png_sha256": "eacdd4cb6a4ebf526e038b717cd2bcd3b8ca68dc6afae4a33b35d4e35f9abf61"
+}

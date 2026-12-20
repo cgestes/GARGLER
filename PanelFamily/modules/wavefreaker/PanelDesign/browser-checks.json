@@ -1,0 +1,8 @@
+{
+  "revision": "J1",
+  "module": "wavefreaker",
+  "renderer": "Orca native browser SVG/canvas",
+  "verification": "Shared family preview controls and mobile layout verified; same rendered SVG embedded in the individual page.",
+  "svg_sha256": "c51e1461d152538ddcc04670f248f6c73b27a7f0cea7c71d0ffc89d6499f3a25",
+  "png_sha256": "67e63e63739482148802b7d2cf54b3e6e2a068f90f9c429626de34fbe9d2d982"
+}

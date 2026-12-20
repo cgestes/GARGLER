@@ -1,128 +1,94 @@
-# GARGLER panel / Rev A
+# GARGLER / MODUL.ARCORE panel / Rev J1
 
-Fabrication files for the approved MODUL.ARCORE Gargler panel. The module's
-original 16 HP outline and all 39 hole positions and diameters are retained.
-The front uses copper, exposed gold and white ink on a black substrate. The
-rear has white identification lettering and no copper artwork.
+Fabrication artwork in the Gargler / Blanks de dingue visual language.
+JLCPCB Gold hatch: black solder mask, exposed ENIG gold and white legends.
+The front signature follows the three-dot/trace MODUL.ARCORE mark from Blanks de dingue.
+Circuit credits **TOIL / NLC** are visible in white ink on both faces.
+The rear carries white identification only, with no copper artwork.
 
-## Files to use
+## Use these files
 
-- **Complete editable package:**
-  [gargler-panel-revA-project.zip](gargler-panel-revA-project.zip), containing
-  the board, source scripts, reference art, fabrication ZIP, proofs and checks.
-- **Upload to the board fabricator:**
-  [gargler-panel-revA-gerbers.zip](release/gargler-panel-revA-gerbers.zip).
-  This archive contains one panel only, with seven Gerber layers and one
-  metric Excellon file. Every hole is non-plated.
-- **Editable board:**
-  [gargler-panel-revA.kicad_pro](release/kicad/gargler-panel-revA.kicad_pro).
-  Open the project in KiCad; the `.kicad_pcb` alongside it holds all geometry.
-- **Actual-size front and hole template:**
-  [gargler-panel-revA-1to1.pdf](release/output/pdf/gargler-panel-revA-1to1.pdf).
-- **Render of the exported layers:**
-  [gargler-gerber-proof.png](release/gargler-gerber-proof.png).
-- **Validation receipt:** [checks.json](release/checks.json), plus the KiCad
-  [DRC report](release/drc.json) and [drill report](release/drill-report.txt).
+- **Fabricator upload:** [Gerber ZIP](release/gargler-panel-revJ1-gerbers.zip). One panel, seven Gerber layers and one metric Excellon file. All holes non-plated.
+- **Editable project:** [KiCad project](release/kicad/gargler-panel-revJ1.kicad_pro), with the `.kicad_pcb` alongside it.
+- **Actual-size fit template:** [A4 PDF](release/output/pdf/gargler-panel-revJ1-1to1.pdf), front art and drill geometry at 1:1.
+- **Exported-layer render:** [gargler-gerber-proof.png](release/gargler-gerber-proof.png).
+- **Validation:** [checks.json](release/checks.json), [KiCad DRC](release/drc.json), [drill report](release/drill-report.txt), [checksums](release/SHA256SUMS.txt).
+- **Complete project:** [gargler-panel-revJ1-project.zip](gargler-panel-revJ1-project.zip), including fabrication files, sources, references and browser artwork.
+- **Interactive preview:** [PanelDesign](../PanelDesign/gargler-modularcore.html). Self-contained HTML with fitted/artwork modes and hole overlay. The artwork comes from the re-read Gerbers; hardware is illustrative.
 
-## Fabrication specification
+## Mechanical definition
 
-The target is [OSH Park After Dark](https://docs.oshpark.com/services/afterdark/),
-matching the Blanks de dingue panels. Request the same construction at another
-supplier only if they can provide it.
+Panel: **81.03981 × 128.49974 mm**, 16 HP envelope; 39 holes.
+Mount centres: X = 7.49998 / 73.53998 mm; Y = 3.00000 / 125.50000 mm in the panel lower-left coordinate convention.
+`reference/mechanics.json` and `release/hole-map.json` use the upper-left origin, X right and Y down. Source archives and layout tables are preserved in `reference/`.
 
-| Setting | Required value |
-| --- | --- |
-| Construction | 2-layer PCB, nominal 1.6 mm |
-| Core | Black, opaque FR-4 |
-| Copper | 1 oz |
-| Solder mask | Clear, both faces |
-| Exposed-metal finish | ENIG gold |
-| Legend | White |
-| Holes | All non-plated |
-| Stencil / assembly | None |
-
-Clear mask over copper produces the copper tone; openings in the mask expose
-the gold finish. Opaque black solder mask would hide the copper artwork.
-The colour choices are not encoded by the Gerber ZIP itself: select the
-specified service/materials when ordering. Ask for fabrication markings to
-stay off the front artwork.
-
-The fabricator lists larger milling tolerances for holes above 6.35 mm.
-That applies to the eight 8.000 mm pot holes and the 6.501 mm toggle hole.
-Their original sizes have been retained.
-
-## Mechanical check
-
-Print the PDF on A4 at **100% / Actual size**, with Fit to page disabled.
-Measure the 100 mm rule first. Check the template against the control board,
-rails, actual hardware and the shaft/thread lengths for a 1.6 mm panel.
+- Original 16 HP outline and all 39 hole centres and diameters retained.
+- The final lower LED follows the source drill at X=42.4 mm, correcting the table entry at 42.2 mm.
 
 | Feature | Diameter (mm) | Count |
 | --- | ---: | ---: |
-| LED | 3.101 | 16 |
-| Mounting screw | 3.200 | 4 |
-| Push button | 5.101 | 2 |
+| Button | 5.101 | 2 |
 | Jack | 6.101 | 8 |
+| LED | 3.101 | 16 |
+| Mount | 3.200 | 4 |
+| Pot | 8.000 | 8 |
 | Toggle | 6.501 | 1 |
-| Potentiometer | 8.000 | 8 |
 
-Panel size: **81.03981 x 128.49974 mm**. The centre-to-centre mounting pitch is
-66.04 mm horizontally and 122.50 mm vertically. Source mechanical geometry is
-preserved in `reference/original-panel-gerbers.zip`. This uses the original
-circular screw holes. One lower LED follows original drill X = 42.4 mm, rather
-than the 42.2 mm typo in the repository's layout table.
+Print the PDF on A4 at **100% / Actual size**, with Fit to page disabled. Measure the 100 mm rule, then check the template against the control board, actual components and rails. Confirm thread and shaft lengths for a 1.6 mm panel. Physical fit and fabrication have not yet been tested.
 
-## Production artwork
+## Fabrication specification
 
-The approved vector drawing is preserved in `reference/approved-artwork.svg`.
-Production adjustments retain the layout, labels and four-material palette:
+Target: **JLCPCB / Gold hatch / Rev J1**, matching the JLCPCB Blanks de dingue edition.
+Upload the Gerber ZIP as **Single PCB**, one design, bare board without assembly.
 
-- The 16 LED collars are slightly wider in diameter for copper-to-hole space.
-- The central field uses 23 evenly spaced contour lines in place of 27 lines
-  that pinched together. This keeps individual lines visible after etching.
-- The four small wave bundles use regular spacing and printable line widths.
-- The small TOIL credit is enlarged for legibility.
-- Masks are resolved into geometry; all lettering is polygons, with no font
-  dependency in the board or fabrication files.
+| Setting | Required value |
+| --- | --- |
+| Construction | 2-layer PCB / nominal 1.6 mm / 1 oz copper |
+| Core | FR4 |
+| Mask | Black on both sides |
+| Exposed metal | ENIG gold |
+| Legend | White on both faces |
+| Holes | All non-plated |
+| Stencil / assembly | None |
 
-The rear lettering is mirrored once into KiCad's top-view coordinates and
-reads normally when viewed from behind. Do not mirror the Gerbers or drill file.
-Gold comes from the intersection of copper and mask openings. White ink has
-clearance from the exposed-gold windows. Finish colours in the proof are
-simulations; actual registration and appearance remain subject to manufacture.
+Thin copper strokes are exposed as gold; broad fills use diagonal gold openings, nominally 0.22 mm wide on a 0.64 mm normal pitch. The remaining copper is covered by black mask. The preview uses dark covered copper, gold and white; there is no visible orange copper finish.
 
-## Checks and rebuilding
+Select **no added marks** and **production file confirmation**. The material and finish settings must be selected when ordering; Gerbers alone do not set these options. See [JLCPCB capabilities](https://jlcpcb.com/capabilities/pcb-capabilities), [marking options](https://jlcpcb.com/help/article/how-to-mark-on-pcb) and [production file confirmation](https://jlcpcb.com/help/article/how-to-confirm-the-production-file).
 
-The build requires a clean KiCad DRC, then reopens the fabrication ZIP and reads
-its Gerbers and Excellon independently with Gerbonara. It verifies:
+Suggested order note: "Decorative Eurorack faceplate. Isolated copper, gold hatch openings and white artwork are intentional. Preserve the artwork, readable front/rear credits and all non-plated holes. Contact me before changing artwork or adding marks."
 
-- the rectangular outline and all 39 drill positions and diameters;
-- agreement between each exported layer and its prepared geometry;
-- copper width/gap at 0.153 mm, mask at 0.102 mm, and ink at 0.127 mm;
-- copper clearance from holes at 0.381 mm and artwork from the perimeter;
-- at least 0.10 mm separation between ink and mask windows;
-- no rear copper artwork;
-- actual-size geometry and disabled automatic scaling in the PDF.
+Review the downloaded production files for clipped lettering, removed islands, filled mask openings and the correct NPTH geometry before approving manufacture. Colours are simulated; no physical finish sample has been inspected.
 
-Feature checks use KLayout polygon geometry on a 1 micrometre grid. Width and
-notch checks exclude tangents along the same rounded tip using a 45-degree
-filter; gaps between separate islands are checked without that angle filter.
-These are manufacturing geometry checks, not a physical fit test or supplier
-CAM approval. Checksums in `release/SHA256SUMS.txt` identify the delivered files.
+JLCPCB routes holes of 6.3 mm or larger; allow for routing tolerances. This includes the 8 mm pot openings and any 6.501 mm toggle openings. Confirm fit with the actual hardware. Do not mirror any manufacturing file.
 
-With Python 3.12, KiCad CLI and the Cairo shared library installed:
+## Artwork and verification
+
+The source drawing is `reference/source-artwork.svg`; `reference/identity.svg` replaces the footer and supplies the rear signature and credits. Both are outlined. `reference/identity.json` records the expected lettering. Minimum-feature cleanup is applied before export. `PanelDesign/gargler-artwork.svg` and the fitted preview show the final manufacturing geometry, not an earlier sketch.
+
+The builder requires zero KiCad DRC violations. It then extracts the upload ZIP and re-reads every Gerber and the Excellon file with Gerbonara. It verifies:
+
+- the outline, all 39 hole positions and diameters, and non-plated metadata;
+- independent source-to-panel geometry, including the explicitly documented corrections/new frame;
+- each exported artwork layer against its prepared geometry;
+- widths and gaps: copper 0.153 mm, mask 0.150 mm, ink 0.150 mm;
+- artwork-to-hole and artwork-to-edge space ≥0.50 mm;
+- ink-to-mask space ≥0.15 mm, with no rear copper or decorative mask openings;
+- every MODUL.ARCORE and upstream-credit character, open letter counter and inter-character gap on both plotted faces;
+- copper underneath every decorative mask opening;
+- true-size PDF geometry and disabled automatic print scaling.
+
+Feature checks use KLayout on a 1 µm grid. Width/notch checks use a 45° angle filter to exclude tangents along one rounded tip; island gaps use no angle filter. Geometry checks are not a physical fit test or supplier CAM approval.
+
+## Rebuild
+
+Requires Python 3.12, KiCad CLI (validated with 10.0.5) and the Cairo shared library. From `PanelFab`:
 
 ```sh
 uv run --python 3.12 --no-project --with-requirements source/requirements.txt python source/build.py --output /tmp/gargler-rebuild
 ```
 
-Run from `PanelFab`. The builder locates `kicad-cli` on PATH, falling back to its
-macOS application path. Override with `--kicad-cli` if needed. Omit `--output`
-to regenerate `release` after all checks pass; preserve any manual board edits
-first. Original artwork and source module Gerbers are never overwritten.
+The builder finds `kicad-cli` on PATH, with a fallback to the macOS KiCad application; override with `--kicad-cli` if required. Omit `--output` to replace the generated `release` after all checks pass. It also regenerates sibling `PanelDesign` previews; preserve manual edits first. Source circuit boards and Gerbers are never modified.
 
-`source/geometry.py` comes from the sibling Blanks de dingue fabrication
-pipeline; the panel's line spacing is drawn to accommodate its cleanup margin.
-The SVG reader supports the primitives and masks in the supplied drawing and
-rejects unsupported constructs. KiCad export timestamps may make new archive
-hashes differ even when the physical geometry is unchanged.
+`source/design.py` generates the original outlined SVGs; `source/identity.py` regenerates the signature and credits. Both use macOS DIN Condensed Bold. The font is **not** required to rebuild the supplied fabrication artwork, PDFs or previews. The board and SVGs contain outlined lettering. `geometry.py` and the SVG parser are adapted from the sibling Blanks de dingue/Gargler pipeline.
+
+The project archive is a delivery snapshot; run the builder and repackage deliberately after edits. KiCad export timestamps can change archive hashes without changing physical geometry. Circuit provenance remains TOIL; original documentation is preserved in `reference/`.

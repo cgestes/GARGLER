@@ -1,6 +1,6 @@
 {
-  "revision": "A",
-  "target": "OSH Park After Dark 2-layer / nominal 1.6 mm / 1 oz / clear mask / black FR4 / ENIG / white ink",
+  "revision": "J1",
+  "target": "JLCPCB 2-layer FR4 / 1.6 mm / 1 oz / black solder mask / ENIG gold hatch / white ink",
   "kicad_version": "10.0.5",
   "drc_violations": 0,
   "geometry": {
@@ -242,7 +242,21 @@
         "diameter": 8.0,
         "kind": "Pot"
       }
-    ]
+    ],
+    "slug": "gargler",
+    "title": "GARGLER",
+    "hp": 16,
+    "tagline": "ORDER IS A PHASE",
+    "repository": "GARGLER",
+    "source_x_min_mm": -3.01998,
+    "notes": [
+      "Original 16 HP outline and all 39 hole centres and diameters retained.",
+      "The final lower LED follows the source drill at X=42.4 mm, correcting the table entry at 42.2 mm."
+    ],
+    "release_name": "gargler-panel-revJ1",
+    "revision": "J1",
+    "finish": "JLCPCB gold hatch",
+    "credits": "TOIL / NLC"
   },
   "production_adjustments": {
     "led_collars": 16,
@@ -254,28 +268,67 @@
       1.3
     ]
   },
+  "source_verification": {
+    "basis": "Original panel outline and non-plated drill source",
+    "source_holes": 39,
+    "intentional_corrections": []
+  },
   "validation": {
+    "identity": {
+      "F": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "F.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / NLC",
+          "layer": "F.SilkS",
+          "characters": 8,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ],
+      "B": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "B.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / NLC",
+          "layer": "B.SilkS",
+          "characters": 8,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ]
+    },
     "holes_verified": 39,
     "max_drill_error_mm": 0.00026,
     "outline_verified": true,
     "artwork": {
       "F": {
         "Cu": {
-          "area_mm2": 986.552,
-          "xor_vs_prepared_mm2": 0.00859,
+          "area_mm2": 1544.8548,
+          "xor_vs_prepared_mm2": 0.010725,
           "minimum_feature_um": 153,
           "feature_errors": 0
         },
         "Mask": {
-          "area_mm2": 573.9273,
-          "xor_vs_prepared_mm2": 0.004341,
-          "minimum_feature_um": 102,
+          "area_mm2": 796.7348,
+          "xor_vs_prepared_mm2": 0.002822,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 254.4393,
-          "xor_vs_prepared_mm2": 0.002314,
-          "minimum_feature_um": 127,
+          "area_mm2": 264.2136,
+          "xor_vs_prepared_mm2": 0.002088,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       },
@@ -289,23 +342,24 @@
         "Mask": {
           "area_mm2": 0.0,
           "xor_vs_prepared_mm2": 0.0,
-          "minimum_feature_um": 102,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 129.3417,
-          "xor_vs_prepared_mm2": 0.001009,
-          "minimum_feature_um": 127,
+          "area_mm2": 31.711,
+          "xor_vs_prepared_mm2": 0.00055,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       }
     }
   },
   "sha256": {
-    "approved_artwork": "0cb027b40db346d81db9b823d9c53f4706aa0fbf463a50a87235d4e4ad9e7fe0",
-    "original_mechanics": "0056759ca42cc07f856fe08428d6f7ee539f47d6ba7cef0254dab70900f2e81f",
-    "board": "b242c508883b5c49cc88b93f3ede59fe07e007fed0ffb29aebc2042588a81df5",
-    "gerber_zip": "e977372555bc3b48b88872cffc288b7c8b74660e52ba6f4de2a456d26a1a9b6c",
-    "print_proof": "41ba17751aced3847caa4451878b6c19586678aa0a1b2579c51b166d4c161f3c"
+    "identity_artwork": "130940ab53bda61d8c06c22c3b6695638518e1091e31b306b91bb711961eb254",
+    "source_artwork": "0cb027b40db346d81db9b823d9c53f4706aa0fbf463a50a87235d4e4ad9e7fe0",
+    "mechanical_definition": "07041b0d60bd5c8445e6f4e8449cdf92f95c9107e8c005f8225b375792ad532a",
+    "board": "ca7d71320afd149f45c61d78ffbfac9ce6e730c9f83f73692607a41ad0ecea9e",
+    "gerber_zip": "5fa435c550016e30fb86c13b6cb8292625384592d8b0f5a75b4c57b218673739",
+    "print_proof": "8059587b676364ee1e2d0552358cb10523db36acbd53e3e2bea83f8f1351cd1a"
   }
 }

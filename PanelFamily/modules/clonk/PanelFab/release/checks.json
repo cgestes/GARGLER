@@ -1,6 +1,6 @@
 {
-  "revision": "A",
-  "target": "OSH Park After Dark 2-layer / nominal 1.6 mm / 1 oz / clear mask / black FR4 / ENIG / white ink",
+  "revision": "J1",
+  "target": "JLCPCB 2-layer FR4 / 1.6 mm / 1 oz / black solder mask / ENIG gold hatch / white ink",
   "kicad_version": "10.0.5",
   "drc_violations": 0,
   "geometry": {
@@ -165,7 +165,11 @@
     "notes": [
       "Gate jack is on the left; LED is on the right, following the original panel and control PCB. The layout table swaps them.",
       "All 21 source holes and the source outline are retained."
-    ]
+    ],
+    "release_name": "clonk-panel-revJ1",
+    "revision": "J1",
+    "finish": "JLCPCB gold hatch",
+    "credits": "TOIL / MFOS"
   },
   "production_adjustments": {},
   "source_verification": {
@@ -174,27 +178,61 @@
     "intentional_corrections": []
   },
   "validation": {
+    "identity": {
+      "F": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "F.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / MFOS",
+          "layer": "F.SilkS",
+          "characters": 9,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ],
+      "B": [
+        {
+          "text": "MODUL.ARCORE",
+          "layer": "B.SilkS",
+          "characters": 12,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        },
+        {
+          "text": "TOIL / MFOS",
+          "layer": "B.SilkS",
+          "characters": 9,
+          "minimum_glyph_gap_um": 230,
+          "counters_verified": true
+        }
+      ]
+    },
     "holes_verified": 21,
     "max_drill_error_mm": 0.00026,
     "outline_verified": true,
     "artwork": {
       "F": {
         "Cu": {
-          "area_mm2": 526.2837,
-          "xor_vs_prepared_mm2": 0.000332,
+          "area_mm2": 1019.0494,
+          "xor_vs_prepared_mm2": 0.000608,
           "minimum_feature_um": 153,
           "feature_errors": 0
         },
         "Mask": {
-          "area_mm2": 225.3445,
-          "xor_vs_prepared_mm2": 0.000665,
-          "minimum_feature_um": 102,
+          "area_mm2": 524.1404,
+          "xor_vs_prepared_mm2": 0.000906,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 192.438,
-          "xor_vs_prepared_mm2": 0.00316,
-          "minimum_feature_um": 127,
+          "area_mm2": 202.3895,
+          "xor_vs_prepared_mm2": 0.002574,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       },
@@ -208,23 +246,24 @@
         "Mask": {
           "area_mm2": 0.0,
           "xor_vs_prepared_mm2": 0.0,
-          "minimum_feature_um": 102,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         },
         "SilkS": {
-          "area_mm2": 28.4556,
-          "xor_vs_prepared_mm2": 0.00013,
-          "minimum_feature_um": 127,
+          "area_mm2": 33.6233,
+          "xor_vs_prepared_mm2": 0.000564,
+          "minimum_feature_um": 150,
           "feature_errors": 0
         }
       }
     }
   },
   "sha256": {
+    "identity_artwork": "58374a963f48fb5bd89f0a8499af5c3070110ef7bb9f2f9fd64de2402254c4ce",
     "source_artwork": "0e7ab70d433f2f5d2b51caf9ba96acd800293e028e82584f11242f62367b5543",
-    "mechanical_definition": "e8a66b08c87e6c7a1110ee1a2d01058e31f2915b524d8c4f922a8a267c2a809b",
-    "board": "9f3c544dfa4d7ae165c7dd32ec08e0d2c20103fd4eb71cfb0a97e5e737e18db6",
-    "gerber_zip": "282004a1c0c47358b7c44cf729db659030c8c5d1192b60c720cb22aacc9ee0df",
-    "print_proof": "4b12e357ca19747b8232fc76096f6b75959c7bb4c1f56ecbeb2c6fec2952a2c9"
+    "mechanical_definition": "9c8af01b618668f1ca015dca791ccf3ba6bfb25a4e913b0edca91b843473c00b",
+    "board": "7548e896eb6d2baf6513bba71b9e047d078e9838176c364e315d0891f5a14029",
+    "gerber_zip": "47ab969decc78c5e6b42cb341bf29b6b91de5f2a45593262f365c0ded2f65496",
+    "print_proof": "ef0677b58a38ffb6b18abcee97615eb8ea603d85665e627bce290381895c0e48"
   }
 }

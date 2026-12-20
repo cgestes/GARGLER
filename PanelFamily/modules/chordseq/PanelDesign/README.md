@@ -9,4 +9,4 @@ Open [chordseq-modularcore.html](chordseq-modularcore.html) for the standalone b
 
 Fabrication files, source verification and mechanical decisions are documented in [PanelFab](../PanelFab/README.md). Colours and hardware appearance are illustrative. No physical panel has been fabricated yet.
 
-`chordseq-fitted.png` is a browser-rendered PNG of the final SVG with illustrative hardware. Browser and narrow-screen checks are recorded in `browser-checks.json`.
+`chordseq-fitted.png` is a browser-rendered PNG of the final SVG with illustrative hardware. Browser checks are recorded in `browser-checks.json`.

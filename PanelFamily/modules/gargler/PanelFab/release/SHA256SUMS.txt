@@ -1,0 +1,4 @@
+ca7d71320afd149f45c61d78ffbfac9ce6e730c9f83f73692607a41ad0ecea9e  kicad/gargler-panel-revJ1.kicad_pcb
+338d86fbc60d1d8beea036583e7fe8ff98659f7d032bba793468723289f27f1e  kicad/gargler-panel-revJ1.kicad_pro
+5fa435c550016e30fb86c13b6cb8292625384592d8b0f5a75b4c57b218673739  gargler-panel-revJ1-gerbers.zip
+8059587b676364ee1e2d0552358cb10523db36acbd53e3e2bea83f8f1351cd1a  output/pdf/gargler-panel-revJ1-1to1.pdf

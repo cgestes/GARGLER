@@ -1,0 +1,8 @@
+{
+  "revision": "J1",
+  "module": "wavefolder",
+  "renderer": "Orca native browser SVG/canvas",
+  "verification": "Shared family preview controls and mobile layout verified; same rendered SVG embedded in the individual page.",
+  "svg_sha256": "f989f12c9b5bf30d0ba90585235284aaf6c4f58d0e9e04714d582d1e58fc5783",
+  "png_sha256": "26b91dac5d09838afe79f8322600fc795abbee68c5b6a7bf30a897f956c5b92d"
+}

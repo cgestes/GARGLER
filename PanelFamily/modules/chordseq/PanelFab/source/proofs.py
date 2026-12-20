@@ -21,7 +21,7 @@ def contours(r):
 
 
 def materials(face):
-    return [(CU,face['Cu']),(GOLD,face['Cu']&face['Mask']),(WHITE,face['SilkS'])]
+    return [('#17191a',face['Cu']),(GOLD,face['Cu']&face['Mask']),(WHITE,face['SilkS'])]
 
 
 def color(ctx,value):
@@ -55,11 +55,11 @@ def preview(faces,m,path):
     def label(x,y,text,size=2.6):
         color(ctx,BLACK);ctx.select_font_face('Helvetica',0,cairo.FONT_WEIGHT_BOLD)
         ctx.set_font_size(size);ctx.move_to(x,y);ctx.show_text(text)
-    label(7,7,m['title']+'  /  REV A  /  GERBER PROOF',2.8)
+    label(7,7,m['title']+'  /  REV J1  /  GERBER PROOF',2.8)
     for i,face in enumerate(faces):
         x=7+i*(w+10)
         ctx.save();ctx.translate(x,12);render(ctx,face,m,back=i==1);ctx.restore()
-        label(x,h+18,'FRONT / Cu + Au + INK' if i==0 else 'REAR / INK',1.8 if w<30 else 2.4)
+        label(x,h+18,'FRONT / BLACK / GOLD / WHITE' if i==0 else 'REAR / INK',1.8 if w<30 else 2.4)
     label(7,h+23,f'Gerber readback / {len(m["holes"])} non-plated holes / simulated finishes',1.55 if w<30 else 2.05)
     surface.write_to_png(str(path))
 
@@ -91,7 +91,7 @@ def print_proof(faces,m,path):
     if m['width_mm']>85:
         return print_wide_proof(faces,m,path)
     c=Canvas(str(path),pagesize=A4,pageCompression=1,invariant=1)
-    c.setTitle(m['title']+' - Rev A - actual-size fabrication proof')
+    c.setTitle(m['title']+' - Rev J1 - actual-size fabrication proof')
     c.setAuthor('MODUL.ARCORE / TOIL circuit')
     c.setViewerPreference('PrintScaling','None')
     w,h=m['width_mm'],m['height_mm']
@@ -104,7 +104,7 @@ def print_proof(faces,m,path):
         c.setStrokeColor(HexColor('#777970'));c.setLineWidth(width*mm)
         c.line(x1*mm,A4[1]-y1*mm,x2*mm,A4[1]-y2*mm)
     text(left,15,'MODUL.ARCORE   /   TOIL CIRCUIT',8.5,True)
-    text(right-38,15,f'{m["hp"]} HP   /   REV A',8.5,True,CU)
+    text(right-38,15,f'{m["hp"]} HP   /   REV J1',8.5,True,CU)
     line(left,20,right,20,.25)
     text(left,32,m['title'],25,True)
     text(left,40,'Print on A4 at 100% / Actual size. Disable Fit to page. Measure the 100 mm rule.',8.8)
@@ -121,9 +121,10 @@ def print_proof(faces,m,path):
         col=i//3;row=i%3
         x=left+col*93
         text(x,212+row*6,f'{label:<15}  {d:.3f} mm   x {count}',8.5)
-    text(left,236,'FINISH: black FR-4, clear mask, ENIG gold and white ink. Nominal 1.6 mm / 2 layers / 1 oz.',8.3)
-    text(left,242,'Large holes (over 6.35 mm) have milling tolerances. Check the actual pots and toggle fit.',8.3)
-    note={'clonk':'Gate jack LEFT / LED RIGHT: follows the panel and control PCB, correcting the table labels.',
+    text(left,236,'FINISH: FR-4, black mask, ENIG gold and white ink. Nominal 1.6 mm / 2 layers / 1 oz.',8.3)
+    text(left,242,'Large holes (6.3 mm or larger) have milling tolerances. Check the actual pots and toggle fit.',8.3)
+    note={'gargler':'All 39 original holes retained. TOIL / NonLinearCircuits provenance appears on both faces.',
+          'clonk':'Gate jack LEFT / LED RIGHT: follows the panel and control PCB, correcting the table labels.',
           'wavefolder':'Custom mount pitch: 19 mm. Use sliding nuts or check the actual rail before ordering.',
           'wavefreaker':'New 12 HP frame; source control layout shifted +4.36 mm in X. Confirm openings on hardware.',
           'rat':'MIX pot holes corrected +0.459 mm in X to match both control-PCB versions.'}[m['slug']]
@@ -142,7 +143,7 @@ def print_proof(faces,m,path):
 def print_wide_proof(faces,m,path):
     """Keep the 165 mm panel at 1:1 on two ordinary A4 sheets."""
     c=Canvas(str(path),pagesize=A4,pageCompression=1,invariant=1)
-    c.setTitle(m['title']+' - Thonk Rev A - two-page actual-size proof')
+    c.setTitle(m['title']+' - Thonk Rev J1 - two-page actual-size proof')
     c.setAuthor('MODUL.ARCORE / TOIL / TimMJN')
     c.setViewerPreference('PrintScaling','None')
     w,h=m['width_mm'],m['height_mm'];left=18;right=192
@@ -154,7 +155,7 @@ def print_wide_proof(faces,m,path):
         c.line(x1*mm,A4[1]-y1*mm,x2*mm,A4[1]-y2*mm)
     for page in [1,2]:
         text(left,15,'MODUL.ARCORE / TOIL / TIMMJN',8.5,True)
-        text(132,15,'165 MM / THONK / REV A',8.5,True,CU)
+        text(132,15,'165 MM / THONK / REV J1',8.5,True,CU)
         ln(left,20,right,20,.25)
         text(left,32,'CHORDSEQ',25,True)
         text(151,32,f'{"ARTWORK" if page==1 else "DRILL TEMPLATE"} / {page} OF 2',8.1,True)
@@ -170,7 +171,7 @@ def print_wide_proof(faces,m,path):
         text(left,235,'Custom 165 mm width / 159 mm mount pitch. Reserve 33 HP; verify the rail or use sliding nuts.',8.15)
         if page==1:
             text(left,242,'Thonk version: RESET/FLIP hole types and the RND centre follow the control-PCB footprints.',8.15)
-            text(left,249,'Black FR4 / clear mask / ENIG / white ink. 2 layers / nominal 1.6 mm / 1 oz. Finish is simulated.',8.15)
+            text(left,249,'FR4 / black mask / ENIG / white ink. 2 layers / nominal 1.6 mm / 1 oz. Finish is simulated.',8.15)
         else:
             text(left,242,'Bottom: RST / DIR inputs at X=33.9 / 55.5; RESET / FLIP buttons at X=44.7 / 66.3 mm.',8.15)
             text(left,249,'RND: X=82.5, Y=37.6 mm from LOWER left (0.1 mm above the source table).',8.15)

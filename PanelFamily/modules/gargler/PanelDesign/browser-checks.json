@@ -1,0 +1,8 @@
+{
+  "revision": "J1",
+  "module": "gargler",
+  "renderer": "Orca native browser SVG/canvas",
+  "verification": "Shared family preview controls and mobile layout verified; same rendered SVG embedded in the individual page.",
+  "svg_sha256": "ed9b20d520397c9f1ca23adc24159ba00e4c49c8e6613afb2d8150dd2bb92371",
+  "png_sha256": "95df1fd71da39fb455b62f772e33c4d1a81cbc1ed19976b38f29bf507e8b6584"
+}
