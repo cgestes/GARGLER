@@ -1,0 +1,27 @@
+Drill report for gargler-panel-revA.kicad_pcb
+Created on 2026-12-20T18:44:49
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'gargler-panel-revA.drl' contains
+    plated through holes:
+    =============================================================
+
+    Total plated holes count 0
+
+
+Not plated through holes are merged with plated holes
+    unplated through holes:
+    =============================================================
+    T1  3.101mm  0.1221"  (16 holes))
+    T2  3.200mm  0.1260"  (4 holes))
+    T3  5.101mm  0.2008"  (2 holes))
+    T4  6.101mm  0.2402"  (8 holes))
+    T5  6.501mm  0.2559"  (1 hole)
+    T6  8.000mm  0.3150"  (8 holes))
+
+    Total unplated holes count 39

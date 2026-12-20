@@ -1,0 +1,96 @@
+{
+  "revision": "A",
+  "modules": [
+    {
+      "module": "CLONK",
+      "slug": "clonk",
+      "repository": "CLONK",
+      "hp": 12,
+      "format": "12 HP",
+      "release_name": "clonk-panel-revA",
+      "holes": 21,
+      "width_mm": 60.71985,
+      "height_mm": 128.49974,
+      "drc_violations": 0,
+      "source_notes": [
+        "Gate jack is on the left; LED is on the right, following the original panel and control PCB. The layout table swaps them.",
+        "All 21 source holes and the source outline are retained."
+      ],
+      "project_sha256": "94640b55f6c3896b2f3d20a0c8c21c7973ae473f13411e815e7d1699e07637fb"
+    },
+    {
+      "module": "WAVEFOLDER",
+      "slug": "wavefolder",
+      "repository": "EurorackWaveFolder",
+      "hp": 5,
+      "format": "5 HP",
+      "release_name": "wavefolder-panel-revA",
+      "holes": 10,
+      "width_mm": 25.0,
+      "height_mm": 128.5,
+      "drc_violations": 0,
+      "source_notes": [
+        "Source panel is 25 mm wide (5 HP envelope). The original four mounting holes at x=3 and 22 mm are retained. Their 19 mm pitch is custom: use sliding nuts or verify the actual rail.",
+        "All 10 source holes and the source outline are retained."
+      ],
+      "project_sha256": "ac3e868b6a83a010e7298245687ecbb23efb13cdbe564da6efcfa5e91fdd6ab8"
+    },
+    {
+      "module": "WAVEFREAKER",
+      "slug": "wavefreaker",
+      "repository": "EurorackWaveFreaker",
+      "hp": 12,
+      "format": "12 HP",
+      "release_name": "wavefreaker-panel-revA",
+      "holes": 19,
+      "width_mm": 60.72,
+      "height_mm": 128.5,
+      "drc_violations": 0,
+      "source_notes": [
+        "New 60.72 x 128.5 mm / 12 HP frame. Source 52 mm component layout is centred with a +4.36 mm X translation.",
+        "All 15 relative component centres are retained. Four new 3.2 mm mounts at x=7.50 / 53.22 and y=3 / 125.5 mm.",
+        "New shaft openings: pots 8 mm, jacks 6.101 mm, toggle 6.501 mm, LED 3.101 mm. Confirm shaft diameters and body fit on the actual build."
+      ],
+      "project_sha256": "598e53868895a938857078cefb72e56d2cac87e08ab9998c2725d07e819a80ec"
+    },
+    {
+      "module": "RAT",
+      "slug": "rat",
+      "repository": "RAT",
+      "hp": 8,
+      "format": "8 HP",
+      "release_name": "rat-panel-revA",
+      "holes": 14,
+      "width_mm": 39.99991,
+      "height_mm": 128.49974,
+      "drc_violations": 0,
+      "source_notes": [
+        "The two MIX pot openings are corrected +0.459 mm in X to 11 and 29 mm, matching both control-PCB versions and the layout table.",
+        "The source outline, other 12 holes and all hole diameters are retained."
+      ],
+      "project_sha256": "9f28eea6a4c0dc0058d57cf621e096f6b04703a1a4d77e05739f513cda3c87c0"
+    },
+    {
+      "module": "CHORDSEQ / Thonk",
+      "slug": "chordseq",
+      "repository": "EurorackChordSequencer",
+      "hp": 33,
+      "format": "165 MM / THONK",
+      "release_name": "chordseq-thonk-panel-revA",
+      "holes": 69,
+      "width_mm": 165.0,
+      "height_mm": 128.5,
+      "drc_violations": 0,
+      "source_notes": [
+        "Thonk control-board version. The original build uses different STOP/RND buttons and a different RND position.",
+        "Original 165 x 128.5 mm outline and custom 159 mm horizontal mounting pitch retained. Allow 33 HP of rack space and use sliding nuts or check the rail; this is not a standard 33 HP panel width.",
+        "RESET/FLIP inputs at x=33.9 / 55.5 mm use 6.101 mm jack holes; the buttons at x=44.7 / 66.3 mm use 5.101 mm holes. These four diameters correct the supplied panel to match the Thonk PCB and build photo.",
+        "RND is centred at x=82.5, y=37.6 mm from the lower left, 0.1 mm above the table, matching the Thonk switch footprint.",
+        "All 65 component centres and types are checked against the Thonk PCB; the largest remaining source rounding difference is 0.01 mm on RANGE 3. All 69 openings remain non-plated."
+      ],
+      "project_sha256": "c30801fd3dfa26fe7ed842c0045fe312d7a138569fe781c7035a64361816b7ff"
+    }
+  ],
+  "total_holes": 133,
+  "physical_fit_verified": false
+}

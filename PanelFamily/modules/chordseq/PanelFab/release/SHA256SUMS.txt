@@ -1,0 +1,4 @@
+d7625bc98a70b3450fa64c5a56156e24a2bf86b523e6af893fa6c53d93f98ced  kicad/chordseq-thonk-panel-revA.kicad_pcb
+6dc94323704164676927b5086a9d939163fb589628719b630a2abd2cf98deb43  kicad/chordseq-thonk-panel-revA.kicad_pro
+b7a885ad4f233c7296787352ed69435c639090761a701c59b44b93bd15736430  chordseq-thonk-panel-revA-gerbers.zip
+67ce07c61dfba6226e28d9f649efda486c56d1df008c0ca989576577b08b4ba3  output/pdf/chordseq-thonk-panel-revA-1to1.pdf

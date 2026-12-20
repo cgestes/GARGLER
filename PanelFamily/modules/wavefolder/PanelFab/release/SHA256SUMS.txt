@@ -1,0 +1,4 @@
+a38415f8efd23da7e4b46c6efd782cf046df0507d1fd7a319edab305da92220f  kicad/wavefolder-panel-revA.kicad_pcb
+8635ea7596af6a677fb8efe01f4b25848c4436e7de2a6c05ededa1cfe250c803  kicad/wavefolder-panel-revA.kicad_pro
+ffb5ee5680ee5475e5c1666c6333d3e6288c8321b932d300ffbc60a5b3f33b45  wavefolder-panel-revA-gerbers.zip
+e86e9a06bc1190abc116b8842f41b5cb1604938ac3db557f838dcf5baecbdbb1  output/pdf/wavefolder-panel-revA-1to1.pdf

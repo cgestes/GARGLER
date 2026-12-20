@@ -1,0 +1,4 @@
+9d9f74bfea6fdeb0b70ce54ed0d40bf36fe34bdcabd472fe985e363d36ce3f39  kicad/wavefreaker-panel-revA.kicad_pcb
+d64c95bf5e8a4e0314367413511b462d2d96f279af5938d71afdbe6293361a52  kicad/wavefreaker-panel-revA.kicad_pro
+55b3cbab73b2a9801c031313834a71692823939aaeee78cfa73472c0695d0e27  wavefreaker-panel-revA-gerbers.zip
+b62c8fc1280e689f232f4d62c16a4dc2c7ed5fc87132fb9603ed83de187aaf4a  output/pdf/wavefreaker-panel-revA-1to1.pdf

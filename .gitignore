@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local delivery receipt and research scratch files
+/PanelFamily/delivery.json
+/PanelFamily/reference/dailywell-8m.pdf
+/PanelFamily/reference/chordseq-contact.png
+/PanelFamily/reference/chordseq-controls.png

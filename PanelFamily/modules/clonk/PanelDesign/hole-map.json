@@ -1,0 +1,164 @@
+{
+  "width_mm": 60.71985,
+  "height_mm": 128.49974,
+  "source_x_min_mm": -2.85998,
+  "origin": "top-left",
+  "holes": [
+    {
+      "x": 47.85998,
+      "y": 85.49974,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "GATE"
+    },
+    {
+      "x": 7.49998,
+      "y": 2.9997400000000027,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 53.21998,
+      "y": 2.9997400000000027,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 7.49998,
+      "y": 125.49974,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 53.21998,
+      "y": 125.49974,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 12.85998,
+      "y": 99.49974,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "EXT MOD"
+    },
+    {
+      "x": 47.85998,
+      "y": 99.49974,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "EXT IN"
+    },
+    {
+      "x": 47.85998,
+      "y": 113.49974,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "OUT"
+    },
+    {
+      "x": 12.85998,
+      "y": 113.49974,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "AD OUT"
+    },
+    {
+      "x": 30.35998,
+      "y": 113.49974,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "MOD OUT"
+    },
+    {
+      "x": 12.85998,
+      "y": 85.49974,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "GATE"
+    },
+    {
+      "x": 12.85998,
+      "y": 72.49974,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "FAST / SLOW"
+    },
+    {
+      "x": 47.85998,
+      "y": 72.49974,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE / TRIG"
+    },
+    {
+      "x": 30.35998,
+      "y": 72.49974,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "SINE / SQR"
+    },
+    {
+      "x": 12.85998,
+      "y": 25.499740000000003,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "ATTACK"
+    },
+    {
+      "x": 30.35998,
+      "y": 18.499740000000003,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "MOD FREQ"
+    },
+    {
+      "x": 12.85998,
+      "y": 50.49974,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "DECAY"
+    },
+    {
+      "x": 30.35998,
+      "y": 43.49974,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CUTOFF"
+    },
+    {
+      "x": 47.85998,
+      "y": 25.499740000000003,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "OSC FREQ"
+    },
+    {
+      "x": 47.85998,
+      "y": 50.49974,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "RES"
+    },
+    {
+      "x": 30.35998,
+      "y": 92.49974,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "MOD LEVEL"
+    }
+  ],
+  "slug": "clonk",
+  "title": "CLONK",
+  "hp": 12,
+  "tagline": "METAL HAS MEMORY",
+  "repository": "CLONK",
+  "notes": [
+    "Gate jack is on the left; LED is on the right, following the original panel and control PCB. The layout table swaps them.",
+    "All 21 source holes and the source outline are retained."
+  ]
+}

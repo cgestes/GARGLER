@@ -1,0 +1,31 @@
+{
+  "browser": "Orca WKWebView",
+  "module": "ChordSeq Thonk",
+  "component_counts": {
+    "Pot": 24,
+    "Jack": 15,
+    "Toggle": 13,
+    "Button": 3,
+    "LED": 10,
+    "Mount": 4
+  },
+  "fitted_toggle": true,
+  "artwork_toggle": true,
+  "hole_overlay_toggle": true,
+  "desktop": {
+    "width": 1500,
+    "panel_height_px": 680,
+    "page_overflow": false
+  },
+  "narrow_screen": {
+    "width": 430,
+    "page_width": 430,
+    "gallery_width": 394,
+    "gallery_scroll_width": 713,
+    "scrollable_to_right_edge": true
+  },
+  "visual_review": "Final fitted SVG rasterized by the browser into chordseq-fitted.png and inspected; both A4 PDF pages rendered and inspected.",
+  "window_screenshot": "The screenshot API timed out; the PNG uses the browser SVG renderer instead.",
+  "preview": "chordseq-fitted.png",
+  "physical_fit_verified": false
+}

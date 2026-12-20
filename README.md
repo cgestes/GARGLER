@@ -1,4 +1,32 @@
 # GARGLER - a chaotic CV generator Eurorack module
+
+## MODUL.ARCORE panel / Rev A
+
+This fork adds a black, copper, gold and white **Gargler** panel, with editable
+KiCad sources, fabrication Gerbers and a full-size fit template. The original
+module design and documentation are by [TOILmodular](https://github.com/TOILmodular/GARGLER).
+
+<img height="420" src="PanelDesign/gargler-fitted.svg" alt="Gargler MODUL.ARCORE panel with illustrative hardware">
+
+- **Fabrication instructions:** [PanelFab](PanelFab/README.md)
+- **Fabricator upload:** [Gerber ZIP](PanelFab/release/gargler-panel-revA-gerbers.zip)
+- **Complete editable package:** [Project ZIP](PanelFab/gargler-panel-revA-project.zip)
+- **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/gargler-panel-revA-1to1.pdf)
+- **Final exported layers:** [Gerber proof](PanelFab/release/gargler-gerber-proof.png)
+- **Interactive preview:** [Download this self-contained HTML and open it in a browser](PanelDesign/gargler-modularcore.html)
+
+The fabrication release passed KiCad DRC and independent Gerber/Excellon
+readback checks. Physical fit has not been tested; check the 1:1 template
+against the actual hardware and rails before ordering.
+
+The image and interactive preview preserve the original design study; use the
+final exported-layer proof and `PanelFab` files for manufacturing.
+
+The [extended panel family](PanelFamily/README.md) includes CLONK, WaveFolder,
+WaveFreaker, RAT and ChordSeq, with a combined preview and project bundle.
+
+## Original module documentation
+
 This Eurorack module provides four different outputs with chaotic CV values.
 It is based on an idea derived from the 8 Bit Cipher module from NonLinearCircuits.
 

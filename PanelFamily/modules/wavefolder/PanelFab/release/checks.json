@@ -1,0 +1,153 @@
+{
+  "revision": "A",
+  "target": "OSH Park After Dark 2-layer / nominal 1.6 mm / 1 oz / clear mask / black FR4 / ENIG / white ink",
+  "kicad_version": "10.0.5",
+  "drc_violations": 0,
+  "geometry": {
+    "width_mm": 25.0,
+    "height_mm": 128.5,
+    "source_x_min_mm": 0.0,
+    "origin": "top-left",
+    "holes": [
+      {
+        "x": 3.0,
+        "y": 3.0,
+        "diameter": 3.2,
+        "kind": "Mount",
+        "label": "Mount"
+      },
+      {
+        "x": 22.0,
+        "y": 3.0,
+        "diameter": 3.2,
+        "kind": "Mount",
+        "label": "Mount"
+      },
+      {
+        "x": 3.0,
+        "y": 125.5,
+        "diameter": 3.2,
+        "kind": "Mount",
+        "label": "Mount"
+      },
+      {
+        "x": 22.0,
+        "y": 125.5,
+        "diameter": 3.2,
+        "kind": "Mount",
+        "label": "Mount"
+      },
+      {
+        "x": 12.5,
+        "y": 96.0,
+        "diameter": 6.101,
+        "kind": "Jack",
+        "label": "RANGE CV"
+      },
+      {
+        "x": 7.5,
+        "y": 113.5,
+        "diameter": 6.101,
+        "kind": "Jack",
+        "label": "IN"
+      },
+      {
+        "x": 17.5,
+        "y": 113.5,
+        "diameter": 6.101,
+        "kind": "Jack",
+        "label": "OUT"
+      },
+      {
+        "x": 12.5,
+        "y": 23.5,
+        "diameter": 8.0,
+        "kind": "Pot",
+        "label": "SHAPE"
+      },
+      {
+        "x": 12.5,
+        "y": 48.5,
+        "diameter": 8.0,
+        "kind": "Pot",
+        "label": "RANGE"
+      },
+      {
+        "x": 12.5,
+        "y": 73.5,
+        "diameter": 8.0,
+        "kind": "Pot",
+        "label": "RANGE CV"
+      }
+    ],
+    "slug": "wavefolder",
+    "title": "WAVEFOLDER",
+    "hp": 5,
+    "tagline": "BEND THE RULES",
+    "repository": "EurorackWaveFolder",
+    "notes": [
+      "Source panel is 25 mm wide (5 HP envelope). The original four mounting holes at x=3 and 22 mm are retained. Their 19 mm pitch is custom: use sliding nuts or verify the actual rail.",
+      "All 10 source holes and the source outline are retained."
+    ]
+  },
+  "production_adjustments": {},
+  "source_verification": {
+    "basis": "Original panel outline and non-plated drill source",
+    "source_holes": 10,
+    "intentional_corrections": []
+  },
+  "validation": {
+    "holes_verified": 10,
+    "max_drill_error_mm": 0.0,
+    "outline_verified": true,
+    "artwork": {
+      "F": {
+        "Cu": {
+          "area_mm2": 304.1834,
+          "xor_vs_prepared_mm2": 0.001048,
+          "minimum_feature_um": 153,
+          "feature_errors": 0
+        },
+        "Mask": {
+          "area_mm2": 117.8562,
+          "xor_vs_prepared_mm2": 0.000231,
+          "minimum_feature_um": 102,
+          "feature_errors": 0
+        },
+        "SilkS": {
+          "area_mm2": 122.3761,
+          "xor_vs_prepared_mm2": 0.002224,
+          "minimum_feature_um": 127,
+          "feature_errors": 0
+        }
+      },
+      "B": {
+        "Cu": {
+          "area_mm2": 0.0,
+          "xor_vs_prepared_mm2": 0.0,
+          "minimum_feature_um": 153,
+          "feature_errors": 0
+        },
+        "Mask": {
+          "area_mm2": 0.0,
+          "xor_vs_prepared_mm2": 0.0,
+          "minimum_feature_um": 102,
+          "feature_errors": 0
+        },
+        "SilkS": {
+          "area_mm2": 27.9022,
+          "xor_vs_prepared_mm2": 0.00012,
+          "minimum_feature_um": 127,
+          "feature_errors": 0
+        }
+      }
+    }
+  },
+  "sha256": {
+    "source_artwork": "62341d84c52cb6f22015d11b8e1430f2a7e7ae3a9d57e31cee45b13560eb7f04",
+    "mechanical_definition": "2ed4512775bd3a0c862a24ac1d818eded9c03bd75d88fcfa92ad401f910b7911",
+    "board": "a38415f8efd23da7e4b46c6efd782cf046df0507d1fd7a319edab305da92220f",
+    "gerber_zip": "ffb5ee5680ee5475e5c1666c6333d3e6288c8321b932d300ffbc60a5b3f33b45",
+    "print_proof": "e86e9a06bc1190abc116b8842f41b5cb1604938ac3db557f838dcf5baecbdbb1"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "width_mm": 60.72,
+  "height_mm": 128.5,
+  "source_x_min_mm": -4.36,
+  "origin": "top-left",
+  "holes": [
+    {
+      "x": 15.36,
+      "y": 18.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "IN LVL"
+    },
+    {
+      "x": 33.36,
+      "y": 18.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "SHAPE"
+    },
+    {
+      "x": 48.36,
+      "y": 18.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "SIGNAL"
+    },
+    {
+      "x": 15.36,
+      "y": 43.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "PLS LVL"
+    },
+    {
+      "x": 33.36,
+      "y": 43.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "SHAPER MODE"
+    },
+    {
+      "x": 15.36,
+      "y": 68.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "SUB 1 LVL"
+    },
+    {
+      "x": 33.36,
+      "y": 68.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "WAVE LVL"
+    },
+    {
+      "x": 48.36,
+      "y": 71.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "SHAPE CV 1"
+    },
+    {
+      "x": 48.36,
+      "y": 83.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "SHAPE CV 2"
+    },
+    {
+      "x": 15.36,
+      "y": 93.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "SUB 2 LVL"
+    },
+    {
+      "x": 33.36,
+      "y": 93.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "STEP LVL"
+    },
+    {
+      "x": 48.36,
+      "y": 101.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "STEP CV 1"
+    },
+    {
+      "x": 15.36,
+      "y": 113.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "IN"
+    },
+    {
+      "x": 33.36,
+      "y": 113.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "OUT"
+    },
+    {
+      "x": 48.36,
+      "y": 113.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "STEP CV 2"
+    },
+    {
+      "x": 7.5,
+      "y": 3,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 53.22,
+      "y": 3,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 7.5,
+      "y": 125.5,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 53.22,
+      "y": 125.5,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    }
+  ],
+  "slug": "wavefreaker",
+  "title": "WAVEFREAKER",
+  "hp": 12,
+  "tagline": "NORMAL IS OVER",
+  "repository": "EurorackWaveFreaker",
+  "notes": [
+    "New 60.72 x 128.5 mm / 12 HP frame. Source 52 mm component layout is centred with a +4.36 mm X translation.",
+    "All 15 relative component centres are retained. Four new 3.2 mm mounts at x=7.50 / 53.22 and y=3 / 125.5 mm.",
+    "New shaft openings: pots 8 mm, jacks 6.101 mm, toggle 6.501 mm, LED 3.101 mm. Confirm shaft diameters and body fit on the actual build."
+  ]
+}

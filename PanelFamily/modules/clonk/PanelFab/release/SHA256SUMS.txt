@@ -1,0 +1,4 @@
+9f3c544dfa4d7ae165c7dd32ec08e0d2c20103fd4eb71cfb0a97e5e737e18db6  kicad/clonk-panel-revA.kicad_pcb
+f530fcdf08b48052d4d158e5547df80d7fbc06f9dcce4cb548d8319aace5a36e  kicad/clonk-panel-revA.kicad_pro
+282004a1c0c47358b7c44cf729db659030c8c5d1192b60c720cb22aacc9ee0df  clonk-panel-revA-gerbers.zip
+4b12e357ca19747b8232fc76096f6b75959c7bb4c1f56ecbeb2c6fec2952a2c9  output/pdf/clonk-panel-revA-1to1.pdf

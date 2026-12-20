@@ -1,0 +1,87 @@
+{
+  "width_mm": 25.0,
+  "height_mm": 128.5,
+  "source_x_min_mm": 0.0,
+  "origin": "top-left",
+  "holes": [
+    {
+      "x": 3.0,
+      "y": 3.0,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 22.0,
+      "y": 3.0,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 3.0,
+      "y": 125.5,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 22.0,
+      "y": 125.5,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 12.5,
+      "y": 96.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "RANGE CV"
+    },
+    {
+      "x": 7.5,
+      "y": 113.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "IN"
+    },
+    {
+      "x": 17.5,
+      "y": 113.5,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "OUT"
+    },
+    {
+      "x": 12.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "SHAPE"
+    },
+    {
+      "x": 12.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "RANGE"
+    },
+    {
+      "x": 12.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "RANGE CV"
+    }
+  ],
+  "slug": "wavefolder",
+  "title": "WAVEFOLDER",
+  "hp": 5,
+  "tagline": "BEND THE RULES",
+  "repository": "EurorackWaveFolder",
+  "notes": [
+    "Source panel is 25 mm wide (5 HP envelope). The original four mounting holes at x=3 and 22 mm are retained. Their 19 mm pitch is custom: use sliding nuts or verify the actual rail.",
+    "All 10 source holes and the source outline are retained."
+  ]
+}

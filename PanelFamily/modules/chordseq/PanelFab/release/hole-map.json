@@ -1,0 +1,572 @@
+{
+  "width_mm": 165.0,
+  "height_mm": 128.5,
+  "source_x_min_mm": 0.0,
+  "origin": "top-left",
+  "holes": [
+    {
+      "x": 12.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 1",
+      "step": 1,
+      "lit": false
+    },
+    {
+      "x": 32.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 2",
+      "step": 2,
+      "lit": false
+    },
+    {
+      "x": 52.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 3",
+      "step": 3,
+      "lit": true
+    },
+    {
+      "x": 72.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 4",
+      "step": 4,
+      "lit": false
+    },
+    {
+      "x": 92.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 5",
+      "step": 5,
+      "lit": false
+    },
+    {
+      "x": 112.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 6",
+      "step": 6,
+      "lit": false
+    },
+    {
+      "x": 132.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 7",
+      "step": 7,
+      "lit": false
+    },
+    {
+      "x": 152.5,
+      "y": 11.5,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "STEP 8",
+      "step": 8,
+      "lit": false
+    },
+    {
+      "x": 5.0,
+      "y": 112.0,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "CLOCK LED",
+      "lit": true
+    },
+    {
+      "x": 160.0,
+      "y": 112.0,
+      "diameter": 3.101,
+      "kind": "LED",
+      "label": "GATE LED",
+      "lit": true
+    },
+    {
+      "x": 3.0,
+      "y": 3.0,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 162.0,
+      "y": 3.0,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 3.0,
+      "y": 125.5,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 162.0,
+      "y": 125.5,
+      "diameter": 3.2,
+      "kind": "Mount",
+      "label": "Mount"
+    },
+    {
+      "x": 33.9,
+      "y": 112.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "RST IN"
+    },
+    {
+      "x": 55.5,
+      "y": 112.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "DIR IN"
+    },
+    {
+      "x": 77.1,
+      "y": 112.0,
+      "diameter": 5.101,
+      "kind": "Button",
+      "label": "STEP"
+    },
+    {
+      "x": 12.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G1"
+    },
+    {
+      "x": 32.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G2"
+    },
+    {
+      "x": 52.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G3"
+    },
+    {
+      "x": 72.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G4"
+    },
+    {
+      "x": 92.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G5"
+    },
+    {
+      "x": 112.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G6"
+    },
+    {
+      "x": 132.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G7"
+    },
+    {
+      "x": 152.5,
+      "y": 92.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "G8"
+    },
+    {
+      "x": 12.3,
+      "y": 112.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "CLK"
+    },
+    {
+      "x": 44.7,
+      "y": 112.0,
+      "diameter": 5.101,
+      "kind": "Button",
+      "label": "RESET"
+    },
+    {
+      "x": 66.3,
+      "y": 112.0,
+      "diameter": 5.101,
+      "kind": "Button",
+      "label": "FLIP"
+    },
+    {
+      "x": 87.9,
+      "y": 112.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "CV 1"
+    },
+    {
+      "x": 109.5,
+      "y": 112.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "CV 2"
+    },
+    {
+      "x": 131.1,
+      "y": 112.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "CV 3"
+    },
+    {
+      "x": 152.7,
+      "y": 112.0,
+      "diameter": 6.101,
+      "kind": "Jack",
+      "label": "GATE"
+    },
+    {
+      "x": 82.5,
+      "y": 90.9,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "RND"
+    },
+    {
+      "x": 12.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 1"
+    },
+    {
+      "x": 32.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 2"
+    },
+    {
+      "x": 52.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 3"
+    },
+    {
+      "x": 72.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 4"
+    },
+    {
+      "x": 92.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 5"
+    },
+    {
+      "x": 112.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 6"
+    },
+    {
+      "x": 132.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 7"
+    },
+    {
+      "x": 152.5,
+      "y": 101.5,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "GATE 8"
+    },
+    {
+      "x": 23.1,
+      "y": 112.0,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "STOP"
+    },
+    {
+      "x": 98.7,
+      "y": 112.0,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "RNG 1"
+    },
+    {
+      "x": 120.3,
+      "y": 112.0,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "RNG 2"
+    },
+    {
+      "x": 141.9,
+      "y": 112.0,
+      "diameter": 6.501,
+      "kind": "Toggle",
+      "label": "RNG 3"
+    },
+    {
+      "x": 12.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 1",
+      "step": 1,
+      "voice": 1
+    },
+    {
+      "x": 32.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 2",
+      "step": 2,
+      "voice": 1
+    },
+    {
+      "x": 52.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 3",
+      "step": 3,
+      "voice": 1
+    },
+    {
+      "x": 72.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 4",
+      "step": 4,
+      "voice": 1
+    },
+    {
+      "x": 92.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 5",
+      "step": 5,
+      "voice": 1
+    },
+    {
+      "x": 112.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 6",
+      "step": 6,
+      "voice": 1
+    },
+    {
+      "x": 132.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 7",
+      "step": 7,
+      "voice": 1
+    },
+    {
+      "x": 152.5,
+      "y": 23.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 1 / STEP 8",
+      "step": 8,
+      "voice": 1
+    },
+    {
+      "x": 12.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 1",
+      "step": 1,
+      "voice": 2
+    },
+    {
+      "x": 32.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 2",
+      "step": 2,
+      "voice": 2
+    },
+    {
+      "x": 52.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 3",
+      "step": 3,
+      "voice": 2
+    },
+    {
+      "x": 72.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 4",
+      "step": 4,
+      "voice": 2
+    },
+    {
+      "x": 92.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 5",
+      "step": 5,
+      "voice": 2
+    },
+    {
+      "x": 112.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 6",
+      "step": 6,
+      "voice": 2
+    },
+    {
+      "x": 132.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 7",
+      "step": 7,
+      "voice": 2
+    },
+    {
+      "x": 152.5,
+      "y": 48.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 2 / STEP 8",
+      "step": 8,
+      "voice": 2
+    },
+    {
+      "x": 12.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 1",
+      "step": 1,
+      "voice": 3
+    },
+    {
+      "x": 32.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 2",
+      "step": 2,
+      "voice": 3
+    },
+    {
+      "x": 52.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 3",
+      "step": 3,
+      "voice": 3
+    },
+    {
+      "x": 72.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 4",
+      "step": 4,
+      "voice": 3
+    },
+    {
+      "x": 92.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 5",
+      "step": 5,
+      "voice": 3
+    },
+    {
+      "x": 112.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 6",
+      "step": 6,
+      "voice": 3
+    },
+    {
+      "x": 132.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 7",
+      "step": 7,
+      "voice": 3
+    },
+    {
+      "x": 152.5,
+      "y": 73.5,
+      "diameter": 8.0,
+      "kind": "Pot",
+      "label": "CV 3 / STEP 8",
+      "step": 8,
+      "voice": 3
+    }
+  ],
+  "slug": "chordseq",
+  "title": "CHORDSEQ",
+  "repository": "EurorackChordSequencer",
+  "hp": 33,
+  "format_label": "165 MM / THONK",
+  "tagline": "MOTION IN HARMONY",
+  "variant": "Thonk",
+  "release_name": "chordseq-thonk-panel-revA",
+  "notes": [
+    "Thonk control-board version. The original build uses different STOP/RND buttons and a different RND position.",
+    "Original 165 x 128.5 mm outline and custom 159 mm horizontal mounting pitch retained. Allow 33 HP of rack space and use sliding nuts or check the rail; this is not a standard 33 HP panel width.",
+    "RESET/FLIP inputs at x=33.9 / 55.5 mm use 6.101 mm jack holes; the buttons at x=44.7 / 66.3 mm use 5.101 mm holes. These four diameters correct the supplied panel to match the Thonk PCB and build photo.",
+    "RND is centred at x=82.5, y=37.6 mm from the lower left, 0.1 mm above the table, matching the Thonk switch footprint.",
+    "All 65 component centres and types are checked against the Thonk PCB; the largest remaining source rounding difference is 0.01 mm on RANGE 3. All 69 openings remain non-plated."
+  ]
+}
