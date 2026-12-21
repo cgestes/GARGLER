@@ -7,14 +7,28 @@ gold and white silkscreen. The MODUL.ARCORE signature follows Blanks de dingue;
 **TOIL / NLC** remains visible in white on both faces. Original module
 design and documentation: [TOILmodular](https://github.com/TOILmodular/GARGLER).
 
+### JLCPCB: upload this file
+
+**[Download UPLOAD-GARGLER-RevJ1.zip](https://raw.githubusercontent.com/cgestes/GARGLER/main/JLCPCB_UPLOAD/UPLOAD-GARGLER-RevJ1.zip)**
+
+Upload this ZIP intact as one design. On an existing order, use **Replace File**.
+It contains only seven Gerber layers and one non-plated drill file; the validated Rev J1 artwork is unchanged.
+**Do not upload an editable `-project.zip`, the repository ZIP or a combined family bundle.** Those contain sources and reference boards.
+See [JLCPCB_UPLOAD](JLCPCB_UPLOAD/README.md) for the upload instructions.
+
 <img height="420" src="PanelDesign/gargler-fitted.png" alt="GARGLER JLCPCB Gold hatch panel with illustrative hardware">
 
 - **Fabrication and ordering instructions:** [PanelFab](PanelFab/README.md)
-- **Upload this panel to JLCPCB:** [Gerber ZIP](PanelFab/release/gargler-panel-revJ1-gerbers.zip)
-- **Complete editable package:** [Project ZIP](PanelFab/gargler-panel-revJ1-project.zip)
 - **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/gargler-panel-revJ1-1to1.pdf)
 - **Front and rear exported layers:** [Gerber proof](PanelFab/release/gargler-gerber-proof.png)
 - **Interactive preview:** [Download this HTML and open it in a browser](PanelDesign/gargler-modularcore.html)
+
+<details>
+<summary>Editable source archive — do not upload to JLCPCB</summary>
+
+[Download the complete source project](PanelFab/gargler-panel-revJ1-project.zip), including editable artwork, reference boards and fabrication snapshots.
+
+</details>
 
 Rev J1 replaces the earlier clear-mask release. All hole centres, diameters and
 the outline are unchanged. KiCad DRC, Gerber/Excellon readback and plotted

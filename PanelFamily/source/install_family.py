@@ -28,8 +28,8 @@ def main():
         src=FAMILY/'modules'/slug;dst=PARENT/repo
         checks=json.loads((src/'PanelFab/release/checks.json').read_text())
         assert checks['revision']=='J1' and checks['drc_violations']==0
-        expected={str(p.relative_to(src)):p for folder in ['PanelFab','PanelDesign'] for p in (src/folder).rglob('*') if deliverable(p)}
-        tracked=set(subprocess.check_output(['git','ls-files','-z','--','PanelFab','PanelDesign'],cwd=dst).decode().split('\0'))-{''}
+        expected={str(p.relative_to(src)):p for folder in ['PanelFab','PanelDesign','JLCPCB_UPLOAD'] for p in (src/folder).rglob('*') if deliverable(p)}
+        tracked=set(subprocess.check_output(['git','ls-files','-z','--','PanelFab','PanelDesign','JLCPCB_UPLOAD'],cwd=dst).decode().split('\0'))-{''}
         for rel in set(expected)|tracked:
             target=dst/rel
             if not target.exists():

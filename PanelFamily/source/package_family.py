@@ -34,6 +34,32 @@ for slug in SLUGS:
     notes='\n'.join('- '+s for s in m['notes'])
     mounts=sorted(set(h['x'] for h in m['holes'] if h['kind']=='Mount'))
     title=m['title']+(' / '+m['variant'] if m.get('variant') else '')
+    upload_name='UPLOAD-'+('CHORDSEQ-THONK' if slug=='chordseq' else slug.upper())+'-RevJ1.zip'
+    gerbers=fab/'release'/(name+'-gerbers.zip')
+    payload=gerbers.read_bytes()
+    assert hashlib.sha256(payload).hexdigest()==checks['sha256']['gerber_zip']
+    with ZipFile(gerbers) as z:
+        assert z.testzip() is None
+        assert len(z.namelist())==8 and all(Path(n).name==n for n in z.namelist())
+        assert {Path(n).suffix for n in z.namelist()}=={'.gtl','.gbl','.gts','.gbs','.gto','.gbo','.gm1','.drl'}
+    upload_folder=root/'JLCPCB_UPLOAD';upload_folder.mkdir(exist_ok=True)
+    (upload_folder/upload_name).write_bytes(payload)
+    (upload_folder/'README.md').write_text(f'''# {title}: JLCPCB upload
+
+**[Download {upload_name}]({upload_name})**
+
+Upload this ZIP intact as one design. For an existing order, use **Replace File** with this ZIP.
+It contains only seven Gerber layers and one metric Excellon drill file, with all holes non-plated.
+It is a byte-for-byte copy of the validated Rev J1 Gerber ZIP in `PanelFab/release`.
+
+Choose 2-layer FR4, 1.6 mm, 1 oz copper, black solder mask, white silkscreen and ENIG gold. No stencil or assembly.
+See [PanelFab](../PanelFab/README.md) for the full specification and fit checks.
+
+**Do not upload a `-project.zip`, the repository ZIP, or the combined family bundle.**
+Those contain editable sources and reference boards, so the intended manufacturing files are ambiguous.
+''')
+    family_upload=FAMILY/'JLCPCB_UPLOAD';family_upload.mkdir(exist_ok=True)
+    (family_upload/upload_name).write_bytes(payload)
     envelope=f'{m["hp"]} HP envelope' if slug!='chordseq' else 'custom width, requiring 33 HP of rack space'
     readme=f'''# {title} / MODUL.ARCORE panel / Rev J1
 
@@ -43,14 +69,21 @@ The front signature follows the three-dot/trace MODUL.ARCORE mark from Blanks de
 Circuit credits **{m["credits"]}** are visible in white ink on both faces.
 The rear carries white identification only, with no copper artwork.
 
-## Use these files
+## Upload to JLCPCB
 
-- **Fabricator upload:** [Gerber ZIP](release/{name}-gerbers.zip). One panel, seven Gerber layers and one metric Excellon file. All holes non-plated.
+**[Download {upload_name}](../JLCPCB_UPLOAD/{upload_name})** and upload it intact, one design per order. Use **Replace File** on an existing order.
+
+This contains exactly seven Gerber layers and one metric Excellon file, with all holes non-plated. It is identical to [the validated Gerber ZIP](release/{name}-gerbers.zip).
+
+**Do not upload `-project.zip`, the repository ZIP or a combined family bundle.** Editable packages contain source files and reference boards; they are not factory uploads. JLCPCB needs the [Gerber and drill files](https://jlcpcb.com/help/article/how-to-generate-gerber-and-drill-files-in-kicad-9) for this panel only.
+
+## Preview, verification and editing
+
 - **Editable project:** [KiCad project](release/kicad/{name}.kicad_pro), with the `.kicad_pcb` alongside it.
 - **Actual-size fit template:** [A4 PDF](release/output/pdf/{name}-1to1.pdf), front art and drill geometry at 1:1.
 - **Exported-layer render:** [{slug}-gerber-proof.png](release/{slug}-gerber-proof.png).
 - **Validation:** [checks.json](release/checks.json), [KiCad DRC](release/drc.json), [drill report](release/drill-report.txt), [checksums](release/SHA256SUMS.txt).
-- **Complete project:** [{name}-project.zip]({name}-project.zip), including fabrication files, sources, references and browser artwork.
+- **Source archive — do not upload to JLCPCB:** [{name}-project.zip]({name}-project.zip), including fabrication files, sources, reference boards and browser artwork.
 - **Interactive preview:** [PanelDesign](../PanelDesign/{slug}-modularcore.html). Self-contained HTML with fitted/artwork modes and hole overlay. The artwork comes from the re-read Gerbers; hardware is illustrative.
 
 ## Mechanical definition
@@ -145,7 +178,7 @@ Fabrication files, source verification and mechanical decisions are documented i
     files=[p for p in root.rglob('*') if deliverable(p)]
     project=fab/(name+'-project.zip')
     archive(project,files,root)
-    rows.append(dict(module=title,slug=slug,repository=m['repository'],hp=m['hp'],format=m.get('format_label',f'{m["hp"]} HP'),release_name=name,holes=len(m['holes']),width_mm=m['width_mm'],height_mm=m['height_mm'],drc_violations=0,credits=m['credits'],identity_checks=checks['validation']['identity'],source_notes=m['notes'],project_sha256=hashlib.sha256(project.read_bytes()).hexdigest()))
+    rows.append(dict(module=title,slug=slug,repository=m['repository'],hp=m['hp'],format=m.get('format_label',f'{m["hp"]} HP'),release_name=name,upload_name=upload_name,upload_sha256=hashlib.sha256(payload).hexdigest(),holes=len(m['holes']),width_mm=m['width_mm'],height_mm=m['height_mm'],drc_violations=0,credits=m['credits'],identity_checks=checks['validation']['identity'],source_notes=m['notes'],project_sha256=hashlib.sha256(project.read_bytes()).hexdigest()))
     print(f'{m["title"]}: packaged {len(files)} files',flush=True)
 
 family_page(FAMILY)
@@ -172,12 +205,19 @@ Six fabrication projects following the Gargler / Blanks de dingue style.
 Open [modularcore-family.html](modularcore-family.html) for the self-contained preview. The final artwork comes from independently re-read Gerbers.
 See the ordinary [PNG preview](modularcore-family.png) or print the [seven-page 1:1 proof](output/pdf/modularcore-family-1to1.pdf) at 100%. ChordSeq uses two A4 sheets to preserve its full 165 mm width.
 
-| Module | Format | Gerbers | Project | Fit proof |
-| --- | ---: | --- | --- | --- |
+## Upload these files to JLCPCB
+
+Download the matching **UPLOAD** ZIP below and upload it intact, one design per order. For an existing order, use **Replace File**.
+Each ZIP contains only seven Gerber layers and one drill file. The panel artwork and geometry are unchanged from the validated Rev J1 release.
+
+**Do not upload an editable `-project.zip`, the repository ZIP, or a combined family bundle.** These contain sources and reference boards, not a single unambiguous production file set.
+
+| Module | Format | JLCPCB upload | Fit proof |
+| --- | ---: | --- | --- |
 '''
 for row in rows:
     slug=row['slug'];base=f'modules/{slug}/PanelFab';name=row['release_name']
-    readme+=f'| {row["module"]} | {row["format"]} | [ZIP]({base}/release/{name}-gerbers.zip) | [editable package]({base}/{name}-project.zip) | [1:1 PDF]({base}/release/output/pdf/{name}-1to1.pdf) |\n'
+    readme+=f'| {row["module"]} | {row["format"]} | [{row["upload_name"]}](JLCPCB_UPLOAD/{row["upload_name"]}) | [1:1 PDF]({base}/release/output/pdf/{name}-1to1.pdf) |\n'
 readme+='''
 All six releases passed KiCad DRC and independent Gerber/Excellon readback checks: 172 holes total. Physical fit and supplier CAM approval remain to be checked using the supplied 1:1 templates.
 
@@ -190,18 +230,44 @@ Mechanical decisions:
 - RAT: two MIX pot holes corrected +0.459 mm in X to agree with both control-PCB versions. Other holes and outline retained.
 - ChordSeq: Thonk version, original 165 mm width and custom 159 mm mount pitch. RESET/FLIP jack/button diameters and the RND centre are corrected to match the Thonk PCB. All 65 control centres/types are independently cross-checked; 69 total holes.
 
-Manufacture at JLCPCB as FR4 / black solder mask / ENIG gold hatch / white ink, 2 layers, nominal 1.6 mm, 1 oz copper. See each project's README for the full order specification and checks. No fabrication order has been placed.
+Manufacture at JLCPCB as FR4 / black solder mask / ENIG gold hatch / white ink, 2 layers, nominal 1.6 mm, 1 oz copper. See each project's README for the full order specification and checks.
 
-[Complete editable bundle](modularcore-panels-revJ1-projects.zip) contains all six editable project snapshots and this preview. [Download all six Gerber ZIPs](modularcore-jlcpcb-revJ1-gerbers.zip), extract the bundle, then upload one module ZIP per order. Each module has its own upload ZIP; do not upload the complete project bundle as one PCB.
+<details>
+<summary>Editable sources and batch download — do not upload these archives directly</summary>
 
-`source/prepare_jlcpcb.py` refreshes all six staged builders and their outlined signatures. The original source drawings and mechanical references are preserved. `source/package_family.py` packages validated releases. Each module's own `PanelFab/source/build.py` can rebuild independently from its preserved references.
+[Complete editable bundle](modularcore-panels-revJ1-projects.zip) contains all six source projects and this preview. It is not a factory upload.
+
+| Module | Editable sources only |
+| --- | --- |
+'''
+for row in rows:
+    readme+=f'| {row["module"]} | [Project ZIP](modules/{row["slug"]}/PanelFab/{row["release_name"]}-project.zip) |\n'
+readme+='''
+[Batch download of the six upload ZIPs](modularcore-jlcpcb-revJ1-gerbers.zip): extract this outer bundle first, then upload one `UPLOAD-…-RevJ1.zip` per order.
+
+</details>
+
+`source/prepare_jlcpcb.py` refreshes all six staged builders and their outlined signatures. The original source drawings and mechanical references are preserved. `source/package_family.py` packages validated releases and byte-identical upload copies. Each module's own `PanelFab/source/build.py` can rebuild independently from its preserved references.
 '''
 (FAMILY/'README.md').write_text(readme)
+(FAMILY/'JLCPCB_UPLOAD/README.md').write_text('''# JLCPCB upload files
+
+Upload one matching ZIP intact per design. On an existing order, use **Replace File**.
+Each contains exactly seven Gerber files and one non-plated Excellon drill file.
+The ZIPs are byte-identical to the validated Rev J1 manufacturing releases.
+
+| Module | Upload this file |
+| --- | --- |
+'''+''.join(f'| {row["module"]} | [{row["upload_name"]}]({row["upload_name"]}) |\n' for row in rows)+'''
+Choose 2-layer FR4, 1.6 mm, 1 oz copper, black solder mask, white silkscreen and ENIG gold. No stencil or assembly.
+Do not upload an editable project archive, a repository download, or a combined bundle. If you downloaded the batch bundle, extract it first and select one `UPLOAD-…-RevJ1.zip`.
+''')
 (FAMILY/'.gitignore').write_text('__pycache__/\n*.pyc\nprepared-family.png\nreference/contact.png\ntmp/\n')
 files=[p for p in (FAMILY/'modules').rglob('*') if deliverable(p)]
 files += [FAMILY/'modules'/row['slug']/'PanelFab'/(row['release_name']+'-project.zip') for row in rows]
 files += [FAMILY/'README.md',FAMILY/'checks.json',FAMILY/'modularcore-family.html',FAMILY/'reference/jlcpcb-process.json',FAMILY/'reference/jlcpcb-gold-hatch.py']
 files += [p for p in (FAMILY/'source').rglob('*') if deliverable(p)]
+files += [p for p in (FAMILY/'JLCPCB_UPLOAD').iterdir() if p.is_file()]
 files += [combined]
 files += [p for p in [FAMILY/'modularcore-family.png',FAMILY/'browser-checks.json'] if p.exists()]
 archive(FAMILY/'modularcore-panels-revJ1-projects.zip',files,FAMILY)
@@ -209,4 +275,4 @@ print('Family package complete.',flush=True)
 
 # Convenience download: one unchanged upload ZIP per module. Extract first.
 archive(FAMILY/'modularcore-jlcpcb-revJ1-gerbers.zip',
-        [FAMILY/'modules'/row['slug']/'PanelFab/release'/(row['release_name']+'-gerbers.zip') for row in rows],FAMILY)
+        [FAMILY/'JLCPCB_UPLOAD'/row['upload_name'] for row in rows]+[FAMILY/'JLCPCB_UPLOAD/README.md'],FAMILY/'JLCPCB_UPLOAD')
